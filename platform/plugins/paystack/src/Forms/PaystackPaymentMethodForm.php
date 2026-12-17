@@ -47,7 +47,7 @@ class PaystackPaymentMethodForm extends PaymentMethodForm
                 'password',
                 TextFieldOption::make()
                     ->label(trans('plugins/paystack::paystack.webhook_secret'))
-                    ->placeholder('whsec_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx')
+                    ->placeholder('whsec_…')
                     ->helperText(trans('plugins/paystack::paystack.webhook_secret_helper'))
                     ->value(BaseHelper::hasDemoModeEnabled() ? '*******************************' : get_payment_setting('webhook_secret', PAYSTACK_PAYMENT_METHOD_NAME))
             )

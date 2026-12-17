@@ -211,7 +211,7 @@ return [
         'resend_key_placeholder' => 'Örn: re_123456789012345678901234567890',
         'resend_key_helper' => 'Yeniden Gönderme API anahtarınız',
         'sendgrid_key' => 'API Anahtarı',
-        'sendgrid_key_placeholder' => 'Örn: SG.xxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx',
+        'sendgrid_key_placeholder' => 'Örn: SG.…',
         'sendgrid_key_helper' => 'SendGrid API anahtarınız',
         'default_locale' => 'Varsayılan e-posta dili',
         'default_locale_helper' => 'Müşteri e-postaları için varsayılan dili seçin. "Otomatik" olarak ayarlandığında, sistem sitenin varsayılan dilini kullanacaktır. Bu, müşteri e-postalarının çalışanın kontrol paneli dilinde gönderilmesini önler.',

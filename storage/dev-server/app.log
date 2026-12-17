@@ -31445,3 +31445,10 @@
 [1688] [Fri Dec 18 00:49:25 2026] 127.0.0.1:59366 Closing
 [1689] [Fri Dec 18 00:49:25 2026] 127.0.0.1:59364 Closing
 [1686] [Fri Dec 18 00:49:25 2026] 127.0.0.1:59365 Closing
+[1684] [Fri Dec 18 01:28:00 2026] Failed to poll event
+[1686] [Fri Dec 18 01:28:00 2026] Failed to poll event
+[1689] [Fri Dec 18 01:28:00 2026] 127.0.0.1:59667 Accepted
+[1688] [Fri Dec 18 01:28:00 2026] Failed to poll event
+[1687] [Fri Dec 18 01:28:00 2026] Failed to poll event
+[Thu Dec 17 18:28:00 2026] 127.0.0.1:59667 [GET] URI: /admin/login
+[1689] [Fri Dec 18 01:28:01 2026] 127.0.0.1:59667 Closing

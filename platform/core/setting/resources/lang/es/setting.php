@@ -211,7 +211,7 @@ return [
         'resend_key_placeholder' => 'Ex: re_123456789012345678901234567890',
         'resend_key_helper' => 'Your Resend API key',
         'sendgrid_key' => 'Clave API',
-        'sendgrid_key_placeholder' => 'Ej: SG.xxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx',
+        'sendgrid_key_placeholder' => 'Ej: SG.…',
         'sendgrid_key_helper' => 'Tu clave API de SendGrid',
         'default_locale' => 'Idioma predeterminado del correo electrónico',
         'default_locale_helper' => 'Seleccione el idioma predeterminado para los correos electrónicos de clientes. Cuando se establece en "Auto", el sistema usará el idioma predeterminado del sitio. Esto evita que los correos electrónicos de clientes se envíen en el idioma del panel del empleado.',

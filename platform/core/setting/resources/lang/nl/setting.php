@@ -211,7 +211,7 @@ return [
         'resend_key_placeholder' => 'Ex: re_123456789012345678901234567890',
         'resend_key_helper' => 'Your Resend API key',
         'sendgrid_key' => 'API Key',
-        'sendgrid_key_placeholder' => 'Bijv: SG.xxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx',
+        'sendgrid_key_placeholder' => 'Bijv: SG.…',
         'sendgrid_key_helper' => 'Uw SendGrid API-sleutel',
         'default_locale' => 'Standaard e-mailtaal',
         'default_locale_helper' => 'Selecteer de standaardtaal voor klant-e-mails. Wanneer ingesteld op "Auto", zal het systeem de standaardtaal van de site gebruiken. Dit voorkomt dat klant-e-mails worden verzonden in de dashboardtaal van de medewerker.',

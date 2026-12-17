@@ -31,7 +31,7 @@ class RazorpayPaymentMethodForm extends PaymentMethodForm
                 TextField::class,
                 TextFieldOption::make()
                     ->label(trans('plugins/razorpay::razorpay.key'))
-                    ->placeholder('rzp_live_xxxxxxxxxxxxxx')
+                    ->placeholder('rzp_live_…')
                     ->helperText(trans('plugins/razorpay::razorpay.key_helper'))
                     ->value(BaseHelper::hasDemoModeEnabled() ? '*******************************' : get_payment_setting('key', RAZORPAY_PAYMENT_METHOD_NAME))
             )
@@ -64,7 +64,7 @@ class RazorpayPaymentMethodForm extends PaymentMethodForm
                 TextField::class,
                 TextFieldOption::make()
                     ->label(trans('plugins/razorpay::razorpay.webhook_secret'))
-                    ->placeholder('whsec_xxxxxxxxxxxxxxxxxxxxxxxx')
+                    ->placeholder('whsec_…')
                     ->helperText(trans('plugins/razorpay::razorpay.webhook_secret_helper'))
                     ->value(BaseHelper::hasDemoModeEnabled() ? '*******************************' : get_payment_setting('webhook_secret', RAZORPAY_PAYMENT_METHOD_NAME))
             )

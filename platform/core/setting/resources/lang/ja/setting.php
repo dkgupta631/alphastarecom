@@ -211,7 +211,7 @@ return [
         'resend_key_placeholder' => 'Ex: re_123456789012345678901234567890',
         'resend_key_helper' => 'Your Resend API key',
         'sendgrid_key' => 'APIキー',
-        'sendgrid_key_placeholder' => '例: SG.xxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx',
+        'sendgrid_key_placeholder' => '例: SG.…',
         'sendgrid_key_helper' => 'SendGrid APIキー',
         'default_locale' => 'デフォルトメール言語',
         'default_locale_helper' => '顧客メールのデフォルト言語を選択してください。「自動」に設定すると、システムはサイトのデフォルト言語を使用します。これにより、スタッフのダッシュボード言語で顧客メールが送信されることを防ぎます。',

@@ -211,7 +211,7 @@ return [
         'resend_key_placeholder' => 'Ex: re_123456789012345678901234567890',
         'resend_key_helper' => 'Your Resend API key',
         'sendgrid_key' => 'API Key',
-        'sendgrid_key_placeholder' => 'Z.B.: SG.xxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx',
+        'sendgrid_key_placeholder' => 'Z.B.: SG.…',
         'sendgrid_key_helper' => 'Ihr SendGrid API-Schlüssel',
         'default_locale' => 'Standard-E-Mail-Sprache',
         'default_locale_helper' => 'Wählen Sie die Standardsprache für Kunden-E-Mails. Bei Einstellung auf "Auto" verwendet das System die Standard-Website-Sprache. Dies verhindert, dass Kunden-E-Mails in der Dashboard-Sprache des Mitarbeiters gesendet werden.',

@@ -211,7 +211,7 @@ return [
         'resend_key_placeholder' => 'Ex: re_123456789012345678901234567890',
         'resend_key_helper' => 'Your Resend API key',
         'sendgrid_key' => 'API ключ',
-        'sendgrid_key_placeholder' => 'Приклад: SG.xxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx',
+        'sendgrid_key_placeholder' => 'Приклад: SG.…',
         'sendgrid_key_helper' => 'Ваш API ключ SendGrid',
         'default_locale' => 'Мова електронної пошти за замовчуванням',
         'default_locale_helper' => 'Виберіть мову за замовчуванням для листів клієнтам. При встановленні "Авто" система використовуватиме мову сайту за замовчуванням. Це запобігає надсиланню листів клієнтам мовою панелі керування співробітника.',

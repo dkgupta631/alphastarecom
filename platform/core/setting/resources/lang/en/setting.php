@@ -198,7 +198,7 @@ return [
         'local_domain_helper' => 'The domain that will be used to identify the server when communicating with remote SMTP servers',
 
         'ses_key' => 'Key',
-        'ses_key_placeholder' => 'Ex: AKIAIOSFODNN7EXAMPLE',
+        'ses_key_placeholder' => 'Ex: AKIA…',
         'ses_key_helper' => 'Your AWS access key ID',
         'ses_secret' => 'Secret',
         'ses_secret_placeholder' => 'Ex: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY',
@@ -216,7 +216,7 @@ return [
         'resend_key_helper' => 'Your Resend API key',
 
         'sendgrid_key' => 'API Key',
-        'sendgrid_key_placeholder' => 'Ex: SG.xxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx',
+        'sendgrid_key_placeholder' => 'Ex: SG.…',
         'sendgrid_key_helper' => 'Your SendGrid API key',
 
         'default_locale' => 'Default email language',

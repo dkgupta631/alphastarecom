@@ -66,7 +66,7 @@ class StripePaymentMethodForm extends PaymentMethodForm
                 TextFieldOption::make()
                     ->label(trans('plugins/stripe::stripe.webhook_secret'))
                     ->value(BaseHelper::hasDemoModeEnabled() ? '*******************************' : get_payment_setting('webhook_secret', 'stripe'))
-                    ->placeholder('whsec_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx')
+                    ->placeholder('whsec_…')
                     ->helperText(trans('plugins/stripe::stripe.webhook_secret_helper'))
             )
             ->addAvailableCountriesField(STRIPE_PAYMENT_METHOD_NAME);

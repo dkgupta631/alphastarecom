@@ -211,7 +211,7 @@ return [
         'resend_key_placeholder' => 'Ví dụ: re_123456789012345678901234567890',
         'resend_key_helper' => 'Khóa API Resend của bạn',
         'sendgrid_key' => 'Khóa API',
-        'sendgrid_key_placeholder' => 'Ví dụ: SG.xxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx',
+        'sendgrid_key_placeholder' => 'Ví dụ: SG.…',
         'sendgrid_key_helper' => 'Khóa API SendGrid của bạn',
         'default_locale' => 'Ngôn ngữ email mặc định',
         'default_locale_helper' => 'Chọn ngôn ngữ mặc định cho email khách hàng. Khi đặt thành "Tự động", hệ thống sẽ sử dụng ngôn ngữ mặc định của trang web. Điều này ngăn email khách hàng được gửi bằng ngôn ngữ bảng điều khiển của nhân viên.',

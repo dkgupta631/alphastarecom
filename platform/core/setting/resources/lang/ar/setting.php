@@ -211,7 +211,7 @@ return [
         'resend_key_placeholder' => 'مثال: re_123456789012345678901234567890',
         'resend_key_helper' => 'مفتاح واجهة برمجة تطبيقات Resend الخاص بك.',
         'sendgrid_key' => 'مفتاح واجهة برمجة التطبيقات',
-        'sendgrid_key_placeholder' => 'مثال: SG.xxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx',
+        'sendgrid_key_placeholder' => 'مثال: SG.…',
         'sendgrid_key_helper' => 'مفتاح واجهة برمجة تطبيقات SendGrid الخاص بك',
         'default_locale' => 'لغة البريد الإلكتروني الافتراضية',
         'default_locale_helper' => 'حدد اللغة الافتراضية لرسائل البريد الإلكتروني للعملاء. عند تعيينها على "تلقائي"، سيستخدم النظام لغة الموقع الافتراضية. هذا يمنع إرسال رسائل البريد الإلكتروني للعملاء بلغة لوحة تحكم الموظف.',

@@ -38,7 +38,7 @@ class MolliePaymentMethodForm extends PaymentMethodForm
                 TextField::class,
                 TextFieldOption::make()
                     ->label(trans('plugins/mollie::mollie.webhook_secret'))
-                    ->placeholder('whsec_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx')
+                    ->placeholder('whsec_…')
                     ->value(BaseHelper::hasDemoModeEnabled() ? '*******************************' : get_payment_setting('webhook_secret', MOLLIE_PAYMENT_METHOD_NAME))
                     ->helperText(trans('plugins/mollie::mollie.webhook_secret_helper'))
             )

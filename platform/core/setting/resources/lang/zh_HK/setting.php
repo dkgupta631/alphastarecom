@@ -211,7 +211,7 @@ return [
         'resend_key_placeholder' => 'Ex: re_123456789012345678901234567890',
         'resend_key_helper' => 'Your Resend API key',
         'sendgrid_key' => 'API 密鑰',
-        'sendgrid_key_placeholder' => '例如: SG.xxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx',
+        'sendgrid_key_placeholder' => '例如: SG.…',
         'sendgrid_key_helper' => '您的 SendGrid API 密鑰',
         'default_locale' => '預設電郵語言',
         'default_locale_helper' => '選擇客戶電郵的預設語言。設定為「自動」時，系統將使用網站的預設語言。這可以防止客戶電郵以員工的控制台語言發送。',
