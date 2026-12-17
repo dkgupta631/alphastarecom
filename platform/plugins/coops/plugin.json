@@ -1,0 +1,14 @@
+{
+    "id": "khbiz/coops",
+    "name": "COOPS",
+    "namespace": "Botble\\Coops\\",
+    "provider": "Botble\\Coops\\Providers\\CoopsServiceProvider",
+    "author": "AlphaStarEcom",
+    "url": "https://khbiz.org",
+    "version": "1.0.0",
+    "description": "Manage COOP and association registrations.",
+    "minimum_core_version": "7.4.0",
+    "require": [
+        "botble/ecommerce"
+    ]
+}

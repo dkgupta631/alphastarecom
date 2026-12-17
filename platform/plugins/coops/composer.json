@@ -1,0 +1,17 @@
+{
+    "name": "khbiz/coops",
+    "description": "COOPS registration management plugin.",
+    "type": "botble-plugin",
+    "autoload": {
+        "psr-4": {
+            "Botble\\Coops\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Botble\\Coops\\Providers\\CoopsServiceProvider"
+            ]
+        }
+    }
+}

@@ -1,0 +1,14 @@
+[1703] [Thu Dec 17 19:56:58 2026] PHP 8.4.1 Development Server (http://127.0.0.1:8080) started
+[1705] [Thu Dec 17 19:56:58 2026] PHP 8.4.1 Development Server (http://127.0.0.1:8080) started
+[1704] [Thu Dec 17 19:56:58 2026] PHP 8.4.1 Development Server (http://127.0.0.1:8080) started
+[1701] [Thu Dec 17 19:56:58 2026] PHP 8.4.1 Development Server (http://127.0.0.1:8080) started
+[1706] [Thu Dec 17 19:56:58 2026] PHP 8.4.1 Development Server (http://127.0.0.1:8080) started
+[1701] [Thu Dec 17 20:13:26 2026] Failed to poll event
+[1703] [Thu Dec 17 20:13:26 2026] Failed to poll event
+[1705] [Thu Dec 17 20:13:26 2026] 127.0.0.1:51336 Accepted
+[1706] [Thu Dec 17 20:13:26 2026] Failed to poll event
+[1704] [Thu Dec 17 20:13:26 2026] 127.0.0.1:51337 Accepted
+[1704] [Thu Dec 17 20:15:13 2026] 127.0.0.1:51337 Closed without sending a request; it was probably just an unused speculative preconnection
+[1705] [Thu Dec 17 20:15:13 2026] 127.0.0.1:51336 Closed without sending a request; it was probably just an unused speculative preconnection
+[1704] [Thu Dec 17 20:15:13 2026] 127.0.0.1:51337 Closing
+[1705] [Thu Dec 17 20:15:13 2026] 127.0.0.1:51336 Closing

@@ -1,0 +1,34 @@
+{
+    "Botble\\Ecommerce\\Models\\ProductCategory": [
+        "e2df835384821fa5036252a0581ba12b@ecommerce_categories_for_widgets_en_fed2d45f335085c7a35cb2e9058094b5",
+        "e2df835384821fa5036252a0581ba12b@ecommerce_categories_for_rendering_select_en_fed2d45f335085c7a35cb2e9058094b5",
+        "e2df835384821fa5036252a0581ba12b@ecommerce_categories_for_widgets_en_f21c3dc6c6e9a53aeb5de0f714e14591",
+        "e2df835384821fa5036252a0581ba12b@ecommerce_categories_for_widgets_en_8d39777e60df67146a10957d7fa8051e",
+        "e2df835384821fa5036252a0581ba12b@ecommerce_categories_for_widgets_en_fe813b3061d59b258794a99256a7ee24",
+        "e2df835384821fa5036252a0581ba12b@ecommerce_categories_for_widgets_en_0fe65f0b836e0220e53e7af99d88c839",
+        "e2df835384821fa5036252a0581ba12b@ecommerce_categories_for_widgets_en_38c2495f1df335aa94464378c899beff"
+    ],
+    "Botble\\Menu\\Models\\Menu": [
+        "876a095a247b966461c4079f23f9e7ae@menu_all_menus_fd9a4e181fba929880e2c315c391ecb7",
+        "876a095a247b966461c4079f23f9e7ae@menu_location_41c9c1d6eab8699f07cc3ac16fb2b4c8",
+        "876a095a247b966461c4079f23f9e7ae@menu_location_fc004a8ba2456c4ecb88ab7f254ef4f9",
+        "876a095a247b966461c4079f23f9e7ae@menu_location_1a1605b4e61bf92f604df3c6aefbda1e",
+        "876a095a247b966461c4079f23f9e7ae@menu_location_96cd85a7a2b78a7e2f53b4b21d6e1859",
+        "876a095a247b966461c4079f23f9e7ae@menu_location_2689d62dfaabc9eb7b65173ea284b6ed"
+    ],
+    "ecommerce_products": [
+        "3c442ee39d4bba2e22eab119c6f7a95e@related_products_116_7_en",
+        "3c442ee39d4bba2e22eab119c6f7a95e@cross_sale_products_116_7_d751713988987e9331980363e24189ce_en",
+        "3c442ee39d4bba2e22eab119c6f7a95e@related_products_43_7_en",
+        "3c442ee39d4bba2e22eab119c6f7a95e@cross_sale_products_43_7_d751713988987e9331980363e24189ce_en"
+    ],
+    "ecommerce_promotions": [
+        "39923daf9ceba6e213666ffda5b0eaea@available_promotions_a09702706ae0f26df2f10dce4198a235",
+        "39923daf9ceba6e213666ffda5b0eaea@product_promotions_69561d5b6baf426cca05e27963b48087",
+        "39923daf9ceba6e213666ffda5b0eaea@d35129f116587507b8f6349adedd5f5c"
+    ],
+    "Botble\\Ecommerce\\Services\\HandleShippingFeeService": [
+        "66d6c800acf0bbfe034c13e9e2145ba3@75b98533b927e69da5a7b7fc42d0c39c",
+        "66d6c800acf0bbfe034c13e9e2145ba3@b2af38a71ed6700a3244e902ab7fc3b0"
+    ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "AlphaStarEcom Portal",
+  "short_name": "AlphaStarEcom",
+  "start_url": "/vipp/dashboard",
+  "scope": "/vipp/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f4f9",
+  "theme_color": "#062364",
+  "icons": [
+    { "src": "/storage/general/favicon.png", "sizes": "any", "type": "image/png", "purpose": "any" }
+  ]
+}

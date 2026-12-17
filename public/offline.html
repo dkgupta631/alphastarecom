@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#0e0e0e">
+    <title>You're offline · AlphaStarEcom</title>
+    <link rel="icon" href="/pwa/icon-192.png">
+    <style>
+        :root { color-scheme: light; --gold: #d4af37; --gold-bright: #c29d28; --bg: #f6f5f1; --surface: #fff; --line: #e7e4dd; --text: #141313; --muted: #6f6b63; --ink: #070707; }
+        * { box-sizing: border-box; }
+        html, body { margin: 0; height: 100%; }
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px 16px calc(24px + env(safe-area-inset-bottom));
+        }
+        main {
+            width: 100%;
+            max-width: 380px;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 32px 24px;
+            text-align: center;
+            box-shadow: 0 1px 2px rgba(14, 14, 14, .06), 0 12px 32px rgba(14, 14, 14, .08); border-top: 4px solid #0e0e0e;
+        }
+        img { width: 88px; height: 88px; border-radius: 22px; }
+        h1 { font: 600 26px/1.25 "EB Garamond", Georgia, "Times New Roman", serif; margin: 20px 0 8px; color: var(--text); }
+        p { margin: 0 0 24px; color: var(--muted); }
+        button {
+            width: 100%;
+            height: 48px;
+            border: 0;
+            border-radius: 6px;
+            background: var(--gold);
+            color: var(--ink);
+            font: 600 16px/1 inherit;
+            cursor: pointer;
+        }
+        button:hover { background: var(--gold-bright); }
+        button:active { opacity: .85; }
+        img { background: #fff; }
+    </style>
+</head>
+<body>
+    <main>
+        <img src="/pwa/icon-192.png" alt="AlphaStarEcom">
+        <h1>You're offline</h1>
+        <p>Check your internet connection. AlphaStarEcom will load again as soon as you're back online.</p>
+        <button type="button" onclick="location.reload()">Try again</button>
+    </main>
+    <script>
+        window.addEventListener('online', function () { location.reload(); });
+    </script>
+</body>
+</html>
