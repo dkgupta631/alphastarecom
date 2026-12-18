@@ -3843,3 +3843,1732 @@
 [11970] [Fri Dec 18 19:07:15 2026] Failed to poll event
 [11972] [Fri Dec 18 19:07:15 2026] 127.0.0.1:60336 [200]: GET /storage/general/placeholder.png
 [11972] [Fri Dec 18 19:07:15 2026] 127.0.0.1:60336 Closing
+[11968] [Fri Dec 18 19:28:57 2026] Failed to poll event
+[11973] [Fri Dec 18 19:28:57 2026] Failed to poll event
+[11972] [Fri Dec 18 19:28:57 2026] Failed to poll event
+[11970] [Fri Dec 18 19:28:57 2026] 127.0.0.1:61192 Accepted
+[11971] [Fri Dec 18 19:28:57 2026] 127.0.0.1:61191 Accepted
+[Fri Dec 18 12:28:57 2026] 127.0.0.1:61191 [GET] URI: /en
+[11971] [Fri Dec 18 19:28:58 2026] 127.0.0.1:61191 Closing
+[Fri Dec 18 12:28:58 2026] 127.0.0.1:61192 [GET] URI: /
+[11970] [Fri Dec 18 19:28:58 2026] 127.0.0.1:61192 Closing
+[11970] [Fri Dec 18 19:28:58 2026] 127.0.0.1:61195 Accepted
+[11971] [Fri Dec 18 19:28:58 2026] Failed to poll event
+[Fri Dec 18 12:28:58 2026] 127.0.0.1:61195 [GET] URI: /products
+[11970] [Fri Dec 18 19:28:58 2026] 127.0.0.1:61195 Closing
+[11971] [Fri Dec 18 19:28:58 2026] Failed to poll event
+[11968] [Fri Dec 18 19:28:58 2026] 127.0.0.1:61197 Accepted
+[Fri Dec 18 12:28:58 2026] 127.0.0.1:61197 [GET] URI: /kh/products
+[11968] [Fri Dec 18 19:28:58 2026] 127.0.0.1:61197 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61199 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61200 Accepted
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61201 Accepted
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61204 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61199 [200]: GET /storage/fonts/addc6f2ab3/splusjakartasansv12ldioaomqnqcsa88c7o9yz4kmcoog4ko70yygg-vbd-e.woff2
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61203 Accepted
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61202 Accepted
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61201 [200]: GET /themes/martfury/plugins/owl-carousel/assets/owl.carousel.min.css
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61201 Closing
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61203 [200]: GET /themes/martfury/plugins/nouislider/nouislider.min.css
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61205 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61200 [200]: GET /themes/martfury/plugins/bootstrap/css/bootstrap.min.css?v=5.3.7
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61203 Closing
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61206 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61199 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61207 Accepted
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61206 [200]: GET /themes/martfury/plugins/lightGallery/css/lightgallery.min.css
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61205 [200]: GET /themes/martfury/plugins/slick/slick.css
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61204 [200]: GET /themes/martfury/fonts/Linearicons/Linearicons/Font/demo-files/demo.css
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61208 Accepted
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61205 Closing
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61206 Closing
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61210 Accepted
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61208 [200]: GET /themes/martfury/plugins/select2/css/select2.min.css
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61204 Closing
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61209 Accepted
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61211 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61207 [200]: GET /themes/martfury/plugins/jquery-bar-rating/themes/fontawesome-stars.css
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61200 Closing
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61209 [200]: GET /themes/martfury/plugins/font-awesome/css/font-awesome.min.css
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61210 [200]: GET /themes/martfury/css/style.css?v=1.41.7
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61207 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61213 Accepted
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61212 Accepted
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61211 [200]: GET /vendor/core/plugins/ecommerce/css/front-ecommerce.css?v=3.11.8
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61209 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61213 [200]: GET /themes/martfury/css/alphastar.css?v=1797528400
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61213 Closing
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61202 [200]: GET /themes/martfury/plugins/owl-carousel/assets/owl.theme.default.min.css
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61212 [200]: GET /themes/martfury/css/style.integration.css?v=1797247019
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61208 Closing
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61202 Closing
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61212 Closing
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61211 Closing
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61214 Accepted
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61215 Accepted
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61210 Closing
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61214 [200]: GET /storage/general/alphastarecom-logo.png
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61215 [200]: GET /storage/snipaste-2026-05-14-17-40-07-150x150.png
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61215 Closing
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61214 Closing
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61218 Accepted
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61217 Accepted
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61216 Accepted
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61219 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61221 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61222 Accepted
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61220 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61221 [200]: GET /manifest.webmanifest
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61217 [200]: GET /vendor/core/plugins/language/css/language-public.css?v=2.2.0
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61218 [200]: GET /themes/martfury/plugins/nouislider/nouislider.min.js
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61222 [200]: GET /themes/martfury/plugins/bootstrap/js/bootstrap.bundle.min.js?v=5.3.7
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61221 Closing
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61217 Closing
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61219 [200]: GET /themes/martfury/plugins/jquery-3.7.1.min.js
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61220 [200]: GET /themes/martfury/plugins/owl-carousel/owl.carousel.min.js?v=1.41.7
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61216 [200]: GET /storage/hand-playstation5-150x150.png
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61218 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61222 Closing
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61216 Closing
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61220 Closing
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61219 Closing
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61223 Accepted
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61224 Accepted
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61225 Accepted
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61226 Accepted
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61223 [200]: GET /themes/martfury/plugins/jquery.matchHeight-min.js
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61224 [200]: GET /themes/martfury/plugins/slick/slick.min.js
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61226 [200]: GET /themes/martfury/plugins/slick-animation.min.js
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61227 Accepted
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61228 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61229 Accepted
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61224 Closing
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61227 [200]: GET /themes/martfury/plugins/lightGallery/js/lightgallery.min.js
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61225 [200]: GET /themes/martfury/plugins/jquery-bar-rating/jquery.barrating.min.js
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61230 Accepted
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61226 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61229 [200]: GET /themes/martfury/fonts/Linearicons/Linearicons/Font/Linearicons.ttf
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61231 Accepted
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61228 [200]: GET /themes/martfury/plugins/sticky-sidebar/sticky-sidebar.min.js
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61231 [200]: GET /themes/martfury/plugins/font-awesome/fonts/fontawesome-webfont.woff2?v=4.6.3
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61223 Closing
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61231 Closing
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61230 [200]: GET /storage/fonts/addc6f2ab3/splusjakartasansv12ldioaomqnqcsa88c7o9yz4kmcoog4ko20yygg-vb.woff2
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61232 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61229 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61234 Accepted
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61227 Closing
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61225 Closing
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61235 Accepted
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61236 Accepted
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61237 Accepted
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61228 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61232 [200]: GET /themes/martfury/plugins/select2/js/select2.min.js
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61235 [200]: GET /themes/martfury/plugins/masonry.pkgd.min.js
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61234 [200]: GET /themes/martfury/js/main.js?v=1.41.7
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61238 Accepted
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61230 Closing
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61236 [200]: GET /themes/martfury/js/backend.js?v=1.41.7
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61232 Closing
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61235 Closing
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61237 [200]: GET /storage/fonts/67d2526d1d/sebgaramondv33slgumqsnjdsmc35jdf1k5gr1sdk-yapi.woff2
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61238 [200]: GET /vendor/core/plugins/ecommerce/libraries/range-slider.js
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61234 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61239 Accepted
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61240 Accepted
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61241 Accepted
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61236 Closing
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61242 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61239 [200]: GET /vendor/core/plugins/ecommerce/js/front-ecommerce.js?v=3.11.8
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61237 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61238 Closing
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61240 [200]: GET /vendor/core/packages/theme/js/toast.js?v=1.41.7
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61243 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61239 Closing
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61243 [200]: GET /storage/snipaste-2026-05-14-16-14-46.png
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61242 [200]: GET /storage/snipaste-2026-05-14-16-18-40.png
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61245 Accepted
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61244 Accepted
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61240 Closing
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61246 Accepted
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61246 [200]: GET /storage/snipaste-2026-05-14-16-08-18.png
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61245 [200]: GET /storage/snipaste-2026-05-14-16-16-31.png
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61241 [200]: GET /storage/cloths.png
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61244 [200]: GET /storage/snipaste-2026-05-14-16-10-11.png
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61242 Closing
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61245 Closing
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61247 Accepted
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61246 Closing
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61241 Closing
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61243 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61248 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61249 Accepted
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61250 Accepted
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61251 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61248 [200]: GET /storage/snipaste-2026-05-14-16-12-56.png
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61247 [200]: GET /storage/apple-airpods-serial-3-1.png
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61250 [200]: GET /pwa/icon-192.png
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61249 [200]: GET /vendor/core/packages/theme/plugins/lazyload.min.js?v=1.41.7
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61244 Closing
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61251 [200]: GET /storage/fonts/addc6f2ab3/splusjakartasansv12ldioaomqnqcsa88c7o9yz4kmcoog4ko50yygg-vbd-e.woff2
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61249 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61248 Closing
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61250 Closing
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61247 Closing
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61251 Closing
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61253 Accepted
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61255 Accepted
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61254 Accepted
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61256 Accepted
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61257 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61252 Accepted
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61257 [200]: GET /vendor/core/core/base/img/flags/id.svg
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61254 [200]: GET /vendor/core/core/base/img/flags/my.svg
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61252 [200]: GET /vendor/core/core/base/img/flags/kh.svg
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61253 [200]: GET /vendor/core/core/base/img/flags/us.svg
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61257 Closing
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61256 [200]: GET /vendor/core/core/base/img/flags/vn.svg
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61252 Closing
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61258 Accepted
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61254 Closing
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61255 [200]: GET /vendor/core/core/base/img/flags/cn.svg
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61256 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61259 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61260 Accepted
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61262 Accepted
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61261 Accepted
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61253 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61259 [200]: GET /vendor/core/core/base/img/flags/th.svg
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61258 [200]: GET /vendor/core/core/base/img/flags/ph.svg
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61255 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61260 [200]: GET /vendor/core/core/base/img/flags/it.svg
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61263 Accepted
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61262 [200]: GET /vendor/core/core/base/img/flags/gb.svg
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61264 Accepted
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61261 [200]: GET /vendor/core/core/base/img/flags/pt.svg
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61259 Closing
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61258 Closing
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61266 Accepted
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61264 [200]: GET /vendor/core/core/base/img/flags/ae.svg
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61267 Accepted
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61265 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61263 [200]: GET /vendor/core/core/base/img/flags/es.svg
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61260 Closing
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61268 Accepted
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61265 [200]: GET /storage/general/placeholder.png
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61262 Closing
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61267 [200]: GET /storage/logitech-mx-master-3-mouse2-300x300.png
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61261 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61263 Closing
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61265 Closing
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61267 Closing
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61266 [200]: GET /storage/customers/14/p1-300x300.jpg
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61268 [200]: GET /storage/kindle-paperwhite-e-reader1-300x300.png
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61264 Closing
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61266 Closing
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61268 Closing
+[11968] [Fri Dec 18 19:28:59 2026] Failed to poll event
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61269 Accepted
+[11971] [Fri Dec 18 19:28:59 2026] Failed to poll event
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61269 [200]: GET /storage/apple-watch-serial-71-300x300.png
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61270 Accepted
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61273 Accepted
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61272 Accepted
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61271 Accepted
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61270 [200]: GET /storage/macbook-pro-13-inch-300x300.png
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61271 [200]: GET /storage/snipaste-2026-05-14-17-07-05-300x300.png
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61275 Accepted
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61273 [200]: GET /storage/apple-airpods-serial-3-1-300x300.png
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61274 Accepted
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61272 [200]: GET /storage/hand-playstation5-300x300.png
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61275 [200]: GET /storage/snipaste-2026-05-14-17-28-45-300x300.png
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61275 Closing
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61270 Closing
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61274 [200]: GET /storage/snipaste-2026-05-14-17-11-01-300x300.png
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61269 Closing
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61277 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61279 Accepted
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61271 Closing
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61278 Accepted
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61272 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61279 [200]: GET /storage/fitbit-sense-smartwatch-digital5-300x300.png
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61276 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61279 Closing
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61280 Accepted
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61273 Closing
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61278 [200]: GET /storage/sony-wh-1000xm4-wireless-headphones2-300x300.png
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61281 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61282 Accepted
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61277 [200]: GET /storage/snipaste-2026-05-14-17-25-00-300x300.png
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61278 Closing
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61274 Closing
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61276 [200]: GET /storage/samsung-galaxy-s22-ultra-digital4-300x300.png
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61281 [200]: GET /storage/gopro-hero10-black-digital1-300x300.png
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61280 [200]: GET /storage/sonos-beam-soundbar1-300x300.png
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61283 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61282 [200]: GET /storage/anker-powercore-power-bank5-300x300.png
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61284 Accepted
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61277 Closing
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61276 Closing
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61285 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61287 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61281 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61282 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61288 Accepted
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61286 Accepted
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61280 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61287 [200]: GET /storage/ipad-pro-129-inch2-300x300.png
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61288 [200]: GET /storage/snipaste-2026-05-14-17-40-07-300x300.png
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61284 [200]: GET /storage/apple-keyboard3-300x300.png
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61283 [200]: GET /storage/samsung-galaxy-buds-pro-300x300.png
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61285 [200]: GET /storage/black-smart-watches-digital3-300x300.png
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61283 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61287 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61288 Closing
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61285 Closing
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61286 [200]: GET /storage/dell-xps-15-laptop4-300x300.png
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61290 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61291 Accepted
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61289 Accepted
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61292 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61290 [200]: GET /storage/dyson-v11-vacuum-cleaner1-300x300.png
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61293 Accepted
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61286 Closing
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61294 Accepted
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61289 [200]: GET /storage/snipaste-2026-05-14-17-17-54-300x300.png
+[11971] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61284 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61291 [200]: GET /storage/nintendo-switch-oled-model2-300x300.png
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61292 [200]: GET /storage/canon-eos-r5-camera1-300x300.png
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61294 [200]: GET /storage/boxed-bluetooth-headphone5-300x300.png
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61294 Closing
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61295 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61293 [200]: GET /storage/headphone-ultra-bass3-300x300.png
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61290 Closing
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61296 Accepted
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61297 Accepted
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61289 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61291 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61293 Closing
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61292 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61298 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61299 Accepted
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61295 [200]: GET /storage/camera-samsung-ss-24-digital-300x300.png
+[11971] [Fri Dec 18 19:28:59 2026] Failed to poll event
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61300 Accepted
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61298 [200]: GET /storage/macbook-pro-13-inch5-300x300.png
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61297 [200]: GET /storage/5-1-300x300.png
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61299 [200]: GET /storage/apple-keyboard-digital1-300x300.png
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61296 [200]: GET /storage/macbook-pro-20151-300x300.png
+[11970] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61297 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61298 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61299 Closing
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61295 Closing
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61300 [200]: GET /storage/macsafe-80w1-300x300.png
+[11973] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61300 Closing
+[11972] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61296 Closing
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61301 Accepted
+[11970] [Fri Dec 18 19:28:59 2026] Failed to poll event
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61301 [200]: GET /pwa/icon-192.png
+[11968] [Fri Dec 18 19:28:59 2026] 127.0.0.1:61301 Closing
+[11970] [Fri Dec 18 19:29:01 2026] Failed to poll event
+[11972] [Fri Dec 18 19:29:01 2026] 127.0.0.1:61303 Accepted
+[11972] [Fri Dec 18 19:29:01 2026] 127.0.0.1:61303 [200]: GET /sw.js
+[11972] [Fri Dec 18 19:29:01 2026] 127.0.0.1:61303 Closing
+[11968] [Fri Dec 18 19:29:08 2026] 127.0.0.1:61305 Accepted
+[11972] [Fri Dec 18 19:29:08 2026] 127.0.0.1:61304 Accepted
+[11970] [Fri Dec 18 19:29:08 2026] Failed to poll event
+[Fri Dec 18 12:29:08 2026] 127.0.0.1:61304 [GET] URI: /th
+[11972] [Fri Dec 18 19:29:09 2026] 127.0.0.1:61304 Closing
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61310 Accepted
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61307 Accepted
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61309 Accepted
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61311 Accepted
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61308 Accepted
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61309 [200]: GET /themes/martfury/plugins/owl-carousel/assets/owl.carousel.min.css
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61311 [200]: GET /themes/martfury/plugins/slick/slick.css
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61312 Accepted
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61312 [200]: GET /themes/martfury/plugins/nouislider/nouislider.min.css
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61311 Closing
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61313 Accepted
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61309 Closing
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61305 [200]: GET /storage/fonts/addc6f2ab3/splusjakartasansv12ldioaomqnqcsa88c7o9yz4kmcoog4ko70yygg-vbd-e.woff2
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61313 [200]: GET /themes/martfury/plugins/lightGallery/css/lightgallery.min.css
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61307 [200]: GET /themes/martfury/fonts/Linearicons/Linearicons/Font/demo-files/demo.css
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61314 Accepted
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61312 Closing
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61310 [200]: GET /themes/martfury/plugins/owl-carousel/assets/owl.theme.default.min.css
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61305 Closing
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61314 [200]: GET /themes/martfury/plugins/jquery-bar-rating/themes/fontawesome-stars.css
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61317 Accepted
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61307 Closing
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61313 Closing
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61318 Accepted
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61317 [200]: GET /themes/martfury/css/style.css?v=1.41.7
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61315 Accepted
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61310 Closing
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61319 Accepted
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61319 [200]: GET /themes/martfury/css/style.integration.css?v=1797247019
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61316 Accepted
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61308 [200]: GET /themes/martfury/plugins/bootstrap/css/bootstrap.min.css?v=5.3.7
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61315 [200]: GET /themes/martfury/plugins/select2/css/select2.min.css
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61319 Closing
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61318 [200]: GET /vendor/core/plugins/ecommerce/css/front-ecommerce.css?v=3.11.8
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61314 Closing
+[11968] [Fri Dec 18 19:29:10 2026] Failed to poll event
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61320 Accepted
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61315 Closing
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61322 Accepted
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61316 [200]: GET /themes/martfury/plugins/font-awesome/css/font-awesome.min.css
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61321 Accepted
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61323 Accepted
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61322 [200]: GET /themes/martfury/fonts/Linearicons/Linearicons/Font/Linearicons.ttf
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61308 Closing
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61321 [200]: GET /storage/fonts/addc6f2ab3/splusjakartasansv12ldioaomqnqcsa88c7o9yz4kmcoog4ko20yygg-vb.woff2
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61316 Closing
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61325 Accepted
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61318 Closing
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61320 [200]: GET /themes/martfury/css/alphastar.css?v=1797528400
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61323 [200]: GET /storage/fonts/67d2526d1d/sebgaramondv33slgumqsnjdsmc35jdf1k5gr1sdk-yapi.woff2
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61324 Accepted
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61321 Closing
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61320 Closing
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61324 [200]: GET /storage/sliderasean.png
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61325 [200]: GET /storage/general/alphastarecom-logo.png
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61317 Closing
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61326 Accepted
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61327 Accepted
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61323 Closing
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61328 Accepted
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61327 [200]: GET /storage/hand-playstation5-150x150.png
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61322 Closing
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61326 [200]: GET /storage/snipaste-2026-05-14-17-40-07-150x150.png
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61326 Closing
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61328 [200]: GET /vendor/core/core/base/libraries/ckeditor/content-styles.css
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61330 Accepted
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61331 Accepted
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61329 Accepted
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61332 Accepted
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61325 Closing
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61327 Closing
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61329 [200]: GET /themes/martfury/plugins/jquery-3.7.1.min.js
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61332 [200]: GET /themes/martfury/plugins/bootstrap/js/bootstrap.bundle.min.js?v=5.3.7
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61331 [200]: GET /themes/martfury/plugins/owl-carousel/owl.carousel.min.js?v=1.41.7
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61328 Closing
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61330 [200]: GET /themes/martfury/plugins/nouislider/nouislider.min.js
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61332 Closing
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61329 Closing
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61330 Closing
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61331 Closing
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61333 Accepted
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61324 Closing
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61333 [200]: GET /themes/martfury/plugins/jquery.matchHeight-min.js
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61334 Accepted
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61335 Accepted
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61336 Accepted
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61337 Accepted
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61334 [200]: GET /themes/martfury/plugins/slick/slick.min.js
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61335 [200]: GET /themes/martfury/plugins/jquery-bar-rating/jquery.barrating.min.js
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61336 [200]: GET /themes/martfury/plugins/slick-animation.min.js
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61338 Accepted
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61339 Accepted
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61336 Closing
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61337 [200]: GET /vendor/core/plugins/language/css/language-public.css?v=2.2.0
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61333 Closing
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61335 Closing
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61340 Accepted
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61337 Closing
+[11971] [Fri Dec 18 19:29:10 2026] Failed to poll event
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61340 [200]: GET /themes/martfury/plugins/sticky-sidebar/sticky-sidebar.min.js
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61341 Accepted
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61342 Accepted
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61343 Accepted
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61340 Closing
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61338 [200]: GET /storage/fonts/addc6f2ab3/splusjakartasansv12ldioaomqnqcsa88c7o9yz4kmcoog4ko50yygg-vbd-e.woff2
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61343 [200]: GET /themes/martfury/js/main.js?v=1.41.7
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61344 Accepted
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61334 Closing
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61341 [200]: GET /themes/martfury/plugins/select2/js/select2.min.js
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61339 [200]: GET /themes/martfury/plugins/lightGallery/js/lightgallery.min.js
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61344 [200]: GET /themes/martfury/js/backend.js?v=1.41.7
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61343 Closing
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61345 Accepted
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61342 [200]: GET /themes/martfury/plugins/masonry.pkgd.min.js
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61346 Accepted
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61344 Closing
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61338 Closing
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61345 [200]: GET /vendor/core/plugins/ecommerce/js/front-ecommerce.js?v=3.11.8
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61346 [200]: GET /vendor/core/packages/theme/js/toast.js?v=1.41.7
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61347 Accepted
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61341 Closing
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61348 Accepted
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61339 Closing
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61345 Closing
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61349 Accepted
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61350 Accepted
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61346 Closing
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61347 [200]: GET /storage/apple-airpods-serial-3-1.png
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61352 Accepted
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61353 Accepted
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61353 [200]: GET /storage/snipaste-2026-05-14-16-10-11.png
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61349 [200]: GET /storage/snipaste-2026-05-14-16-18-40.png
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61342 Closing
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61348 [200]: GET /storage/cloths.png
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61352 [200]: GET /storage/snipaste-2026-05-14-16-14-46.png
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61353 Closing
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61350 [200]: GET /storage/snipaste-2026-05-14-16-08-18.png
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61354 Accepted
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61349 Closing
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61356 Accepted
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61355 Accepted
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61354 [200]: GET /storage/snipaste-2026-05-14-16-16-31.png
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61347 Closing
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61355 [200]: GET /storage/snipaste-2026-05-14-16-12-56.png
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61354 Closing
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61348 Closing
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61350 Closing
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61357 Accepted
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61356 [200]: GET /storage/slidertrade.png
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61358 Accepted
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61355 Closing
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61352 Closing
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61357 [200]: GET /vendor/core/packages/theme/plugins/lazyload.min.js?v=1.41.7
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61358 [200]: GET /pwa/icon-192.png
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61357 Closing
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61358 Closing
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61356 Closing
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61359 Accepted
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61361 Accepted
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61362 Accepted
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61364 Accepted
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61360 Accepted
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61359 [200]: GET /manifest.webmanifest
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61361 [200]: GET /vendor/core/core/base/img/flags/us.svg
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61359 Closing
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61363 Accepted
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61362 [200]: GET /vendor/core/core/base/img/flags/my.svg
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61365 Accepted
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61363 [200]: GET /vendor/core/core/base/img/flags/cn.svg
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61364 [200]: GET /vendor/core/core/base/img/flags/vn.svg
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61360 [200]: GET /vendor/core/core/base/img/flags/th.svg
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61365 [200]: GET /vendor/core/core/base/img/flags/id.svg
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61361 Closing
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61362 Closing
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61367 Accepted
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61368 Accepted
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61366 Accepted
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61367 [200]: GET /vendor/core/core/base/img/flags/ph.svg
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61368 [200]: GET /vendor/core/core/base/img/flags/it.svg
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61370 Accepted
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61363 Closing
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61366 [200]: GET /vendor/core/core/base/img/flags/kh.svg
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61360 Closing
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61364 Closing
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61366 Closing
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61367 Closing
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61365 Closing
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61370 [200]: GET /vendor/core/core/base/img/flags/pt.svg
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61368 Closing
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61370 Closing
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61371 Accepted
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61372 Accepted
+[11973] [Fri Dec 18 19:29:10 2026] Failed to poll event
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61371 [200]: GET /vendor/core/core/base/img/flags/gb.svg
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61371 Closing
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61372 [200]: GET /vendor/core/core/base/img/flags/es.svg
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61372 Closing
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61373 Accepted
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61374 Accepted
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61373 [200]: GET /vendor/core/core/base/img/flags/ae.svg
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61375 Accepted
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61374 [200]: GET /storage/salead1.png
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61375 [200]: GET /storage/electronic.png
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61373 Closing
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61374 Closing
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61375 Closing
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61376 Accepted
+[Fri Dec 18 12:29:10 2026] 127.0.0.1:61376 [POST] URI: /th/ajax/render-ui-blocks
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61377 Accepted
+[Fri Dec 18 12:29:10 2026] 127.0.0.1:61377 [POST] URI: /th/ajax/render-ui-blocks
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61378 Accepted
+[Fri Dec 18 12:29:10 2026] 127.0.0.1:61378 [POST] URI: /th/ajax/render-ui-blocks
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61379 Accepted
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61381 Accepted
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61380 Accepted
+[Fri Dec 18 12:29:10 2026] 127.0.0.1:61379 [POST] URI: /th/ajax/render-ui-blocks
+[Fri Dec 18 12:29:10 2026] 127.0.0.1:61380 [POST] URI: /th/ajax/render-ui-blocks
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61379 Closing
+[Fri Dec 18 12:29:10 2026] 127.0.0.1:61381 [POST] URI: /th/ajax/render-ui-blocks
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61376 Closing
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61387 Accepted
+[11968] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61389 Accepted
+[Fri Dec 18 12:29:10 2026] 127.0.0.1:61387 [POST] URI: /th/ajax/render-ui-blocks
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61378 Closing
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61391 Accepted
+[Fri Dec 18 12:29:10 2026] 127.0.0.1:61391 [POST] URI: /th/ajax/render-ui-blocks
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61381 Closing
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61393 Accepted
+[Fri Dec 18 12:29:10 2026] 127.0.0.1:61393 [POST] URI: /th/ajax/render-ui-blocks
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61380 Closing
+[11972] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61395 Accepted
+[Fri Dec 18 12:29:10 2026] 127.0.0.1:61395 [POST] URI: /th/ajax/render-ui-blocks
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61391 Closing
+[11971] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61396 Accepted
+[Fri Dec 18 12:29:10 2026] 127.0.0.1:61396 [POST] URI: /th/ajax/render-ui-blocks
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61377 Closing
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61399 Accepted
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61399 [200]: GET /themes/martfury/plugins/font-awesome/fonts/fontawesome-webfont.woff2?v=4.6.3
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61399 Closing
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61400 Accepted
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61400 [200]: GET /pwa/icon-192.png
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61400 Closing
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61401 Accepted
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61401 [200]: GET /storage/beauty.png
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61401 Closing
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61402 Accepted
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61402 [200]: GET /storage/fashion.png
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61393 Closing
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61403 Accepted
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61403 [200]: GET /storage/gadget.png
+[11973] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61402 Closing
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61404 Accepted
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61404 [200]: GET /storage/apple-airpods-serial-3-1-300x300.png
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61404 Closing
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61405 Accepted
+[11970] [Fri Dec 18 19:29:10 2026] 127.0.0.1:61405 [200]: GET /storage/computers-300x300.png
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61406 Accepted
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61403 Closing
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61405 Closing
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61407 Accepted
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61406 [200]: GET /storage/cloths-300x300.png
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61407 [200]: GET /storage/snipaste-2026-05-14-16-18-40-300x300.png
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61406 Closing
+[11973] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61408 Accepted
+[11973] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61408 [200]: GET /storage/snipaste-2026-05-14-16-08-18-300x300.png
+[11973] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61408 Closing
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61409 Accepted
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61407 Closing
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61410 Accepted
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61409 [200]: GET /storage/snipaste-2026-05-14-16-14-46-300x300.png
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61410 [200]: GET /storage/snipaste-2026-05-14-16-10-11-300x300.png
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61409 Closing
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61412 Accepted
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61410 Closing
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61413 Accepted
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61412 [200]: GET /storage/snipaste-2026-05-14-16-16-31-300x300.png
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61413 [200]: GET /storage/snipaste-2026-05-14-16-12-56-300x300.png
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61412 Closing
+[11973] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61414 Accepted
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61415 Accepted
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61413 Closing
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61415 [200]: GET /storage/headphone-ultra-bass3-300x300.png
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61416 Accepted
+[11973] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61414 [200]: GET /storage/smart-home-speaker2026-300x300.png
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61415 Closing
+[11973] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61414 Closing
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61416 [200]: GET /storage/boxed-bluetooth-headphone5-300x300.png
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61416 Closing
+[11973] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61417 Accepted
+[11973] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61417 [200]: GET /storage/camera-samsung-ss-24-digital-300x300.png
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61418 Accepted
+[11973] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61417 Closing
+[11973] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61419 Accepted
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61418 [200]: GET /storage/macbook-pro-20151-300x300.png
+[11973] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61419 [200]: GET /storage/5-1-300x300.png
+[11973] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61420 Accepted
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61418 Closing
+[11973] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61419 Closing
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61421 Accepted
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61421 [200]: GET /storage/apple-keyboard-digital1-300x300.png
+[11973] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61420 [200]: GET /storage/macbook-pro-13-inch5-300x300.png
+[11970] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61421 Closing
+[11973] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61422 Accepted
+[11973] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61420 Closing
+[11973] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61422 [200]: GET /storage/macsafe-80w1-300x300.png
+[11973] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61422 Closing
+[11968] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61387 Closing
+[Fri Dec 18 12:29:11 2026] 127.0.0.1:61389 [POST] URI: /th/ajax/render-ui-blocks
+[11971] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61396 Closing
+[11972] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61395 Closing
+[11968] [Fri Dec 18 19:29:11 2026] 127.0.0.1:61389 Closing
+[11972] [Fri Dec 18 19:29:12 2026] 127.0.0.1:61424 Accepted
+[11971] [Fri Dec 18 19:29:12 2026] Failed to poll event
+[11972] [Fri Dec 18 19:29:12 2026] 127.0.0.1:61424 [200]: GET /sw.js
+[11972] [Fri Dec 18 19:29:12 2026] 127.0.0.1:61424 Closing
+[11971] [Fri Dec 18 19:29:17 2026] 127.0.0.1:61425 Accepted
+[Fri Dec 18 12:29:17 2026] 127.0.0.1:61425 [GET] URI: /ae
+[11968] [Fri Dec 18 19:29:17 2026] 127.0.0.1:61426 Accepted
+[11970] [Fri Dec 18 19:29:17 2026] Failed to poll event
+[11972] [Fri Dec 18 19:29:17 2026] Failed to poll event
+[11973] [Fri Dec 18 19:29:17 2026] Failed to poll event
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61425 Closing
+[Fri Dec 18 12:29:18 2026] 127.0.0.1:61426 [GET] URI: /th/ae
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61426 Closing
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61429 Accepted
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61430 Accepted
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61434 Accepted
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61433 Accepted
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61433 [200]: GET /themes/martfury/plugins/bootstrap/css/bootstrap.min.css?v=5.3.7
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61429 [200]: GET /storage/fonts/addc6f2ab3/splusjakartasansv12ldioaomqnqcsa88c7o9yz4kmcoog4ko70yygg-vbd-e.woff2
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61432 Accepted
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61433 Closing
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61431 Accepted
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61430 [200]: GET /themes/martfury/plugins/owl-carousel/assets/owl.carousel.min.css
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61434 [200]: GET /themes/martfury/plugins/slick/slick.css
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61435 Accepted
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61429 Closing
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61436 Accepted
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61435 [200]: GET /themes/martfury/plugins/nouislider/nouislider.min.css
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61431 [200]: GET /themes/martfury/plugins/owl-carousel/assets/owl.theme.default.min.css
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61430 Closing
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61436 [200]: GET /themes/martfury/plugins/lightGallery/css/lightgallery.min.css
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61438 Accepted
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61434 Closing
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61439 Accepted
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61438 [200]: GET /themes/martfury/plugins/select2/css/select2.min.css
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61432 [200]: GET /themes/martfury/fonts/Linearicons/Linearicons/Font/demo-files/demo.css
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61431 Closing
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61437 Accepted
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61432 Closing
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61440 Accepted
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61439 [200]: GET /themes/martfury/plugins/font-awesome/css/font-awesome.min.css
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61441 Accepted
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61438 Closing
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61443 Accepted
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61439 Closing
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61440 [200]: GET /themes/martfury/css/style.css?v=1.41.7
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61441 [200]: GET /vendor/core/plugins/ecommerce/css/front-ecommerce.css?v=3.11.8
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61444 Accepted
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61443 [200]: GET /themes/martfury/css/alphastar.css?v=1797528400
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61442 Accepted
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61435 Closing
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61437 [200]: GET /themes/martfury/plugins/jquery-bar-rating/themes/fontawesome-stars.css
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61436 Closing
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61442 [200]: GET /themes/martfury/css/style.integration.css?v=1797247019
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61445 Accepted
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61437 Closing
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61442 Closing
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61441 Closing
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61444 [200]: GET /storage/general/alphastarecom-logo.png
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61443 Closing
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61445 [200]: GET /storage/snipaste-2026-05-14-17-40-07-150x150.png
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61445 Closing
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61440 Closing
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61444 Closing
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61446 Accepted
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61446 [200]: GET /storage/hand-playstation5-150x150.png
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61447 Accepted
+[11971] [Fri Dec 18 19:29:18 2026] Failed to poll event
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61446 Closing
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61447 [200]: GET /vendor/core/plugins/language/css/language-public.css?v=2.2.0
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61448 Accepted
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61447 Closing
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61448 [200]: GET /manifest.webmanifest
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61448 Closing
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61449 Accepted
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61450 Accepted
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61451 Accepted
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61450 [200]: GET /themes/martfury/plugins/nouislider/nouislider.min.js
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61449 [200]: GET /themes/martfury/plugins/jquery-3.7.1.min.js
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61450 Closing
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61451 [200]: GET /themes/martfury/plugins/owl-carousel/owl.carousel.min.js?v=1.41.7
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61449 Closing
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61452 Accepted
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61451 Closing
+[11968] [Fri Dec 18 19:29:18 2026] Failed to poll event
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61452 [200]: GET /themes/martfury/plugins/bootstrap/js/bootstrap.bundle.min.js?v=5.3.7
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61453 Accepted
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61452 Closing
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61453 [200]: GET /themes/martfury/plugins/slick/slick.min.js
+[11972] [Fri Dec 18 19:29:18 2026] Failed to poll event
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61454 Accepted
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61453 Closing
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61454 [200]: GET /themes/martfury/plugins/jquery-bar-rating/jquery.barrating.min.js
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61455 Accepted
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61454 Closing
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61458 Accepted
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61459 Accepted
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61458 [200]: GET /storage/apple-airpods-serial-3-1.png
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61456 Accepted
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61457 Accepted
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61460 Accepted
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61459 [200]: GET /storage/cloths.png
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61455 [200]: GET /themes/martfury/plugins/lightGallery/js/lightgallery.min.js
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61460 [200]: GET /themes/martfury/js/main.js?v=1.41.7
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61456 [200]: GET /themes/martfury/plugins/select2/js/select2.min.js
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61456 Closing
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61460 Closing
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61455 Closing
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61457 [200]: GET /themes/martfury/plugins/masonry.pkgd.min.js
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61463 Accepted
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61461 Accepted
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61462 Accepted
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61465 Accepted
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61458 Closing
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61459 Closing
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61457 Closing
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61463 [200]: GET /themes/martfury/plugins/sticky-sidebar/sticky-sidebar.min.js
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61464 Accepted
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61462 [200]: GET /themes/martfury/plugins/slick-animation.min.js
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61466 Accepted
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61465 [200]: GET /themes/martfury/js/backend.js?v=1.41.7
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61467 Accepted
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61462 Closing
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61461 [200]: GET /themes/martfury/plugins/jquery.matchHeight-min.js
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61466 [200]: GET /themes/martfury/fonts/Linearicons/Linearicons/Font/Linearicons.ttf
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61467 [200]: GET /storage/fonts/67d2526d1d/sebgaramondv33slgumqsnjdsmc35jdf1k5gr1sdk-yapi.woff2
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61463 Closing
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61468 Accepted
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61469 Accepted
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61464 [200]: GET /storage/fonts/addc6f2ab3/splusjakartasansv12ldioaomqnqcsa88c7o9yz4kmcoog4ko20yygg-vb.woff2
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61470 Accepted
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61465 Closing
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61461 Closing
+[11973] [Fri Dec 18 19:29:18 2026] Failed to poll event
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61470 [200]: GET /vendor/core/packages/theme/js/toast.js?v=1.41.7
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61471 Accepted
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61467 Closing
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61464 Closing
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61469 [200]: GET /vendor/core/plugins/ecommerce/js/front-ecommerce.js?v=3.11.8
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61472 Accepted
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61470 Closing
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61468 [200]: GET /storage/fonts/addc6f2ab3/splusjakartasansv12ldioaomqnqcsa88c7o9yz4kmcoog4ko50yygg-vbd-e.woff2
+[11971] [Fri Dec 18 19:29:18 2026] Failed to poll event
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61473 Accepted
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61471 [200]: GET /storage/snipaste-2026-05-14-16-18-40.png
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61472 [200]: GET /storage/snipaste-2026-05-14-16-08-18.png
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61474 Accepted
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61475 Accepted
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61473 [200]: GET /storage/snipaste-2026-05-14-16-14-46.png
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61468 Closing
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61474 [200]: GET /storage/snipaste-2026-05-14-16-10-11.png
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61476 Accepted
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61469 Closing
+[11971] [Fri Dec 18 19:29:18 2026] Failed to poll event
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61477 Accepted
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61466 Closing
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61475 [200]: GET /storage/snipaste-2026-05-14-16-16-31.png
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61471 Closing
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61478 Accepted
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61472 Closing
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61479 Accepted
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61476 [200]: GET /storage/snipaste-2026-05-14-16-12-56.png
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61479 [200]: GET /vendor/core/core/base/img/flags/th.svg
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61474 Closing
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61477 [200]: GET /vendor/core/packages/theme/plugins/lazyload.min.js?v=1.41.7
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61481 Accepted
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61479 Closing
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61478 [200]: GET /pwa/icon-192.png
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61481 [200]: GET /vendor/core/core/base/img/flags/my.svg
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61482 Accepted
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61475 Closing
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61483 Accepted
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61481 Closing
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61480 Accepted
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61483 [200]: GET /storage/general/placeholder.png
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61484 Accepted
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61473 Closing
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61484 [200]: GET /vendor/core/core/base/img/flags/vn.svg
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61482 [200]: GET /vendor/core/core/base/img/flags/cn.svg
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61478 Closing
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61476 Closing
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61483 Closing
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61480 [200]: GET /vendor/core/core/base/img/flags/us.svg
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61485 Accepted
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61486 Accepted
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61484 Closing
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61487 Accepted
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61477 Closing
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61489 Accepted
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61488 Accepted
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61482 Closing
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61480 Closing
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61488 [200]: GET /vendor/core/core/base/img/flags/it.svg
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61485 [200]: GET /vendor/core/core/base/img/flags/id.svg
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61490 Accepted
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61486 [200]: GET /vendor/core/core/base/img/flags/kh.svg
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61489 [200]: GET /vendor/core/core/base/img/flags/pt.svg
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61487 [200]: GET /vendor/core/core/base/img/flags/ph.svg
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61492 Accepted
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61488 Closing
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61491 Accepted
+[11972] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61485 Closing
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61486 Closing
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61493 Accepted
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61490 [200]: GET /vendor/core/core/base/img/flags/gb.svg
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61492 [200]: GET /vendor/core/core/base/img/flags/ae.svg
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61487 Closing
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61493 [200]: GET /themes/martfury/img/404.jpg
+[11971] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61490 Closing
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61491 [200]: GET /vendor/core/core/base/img/flags/es.svg
+[11968] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61492 Closing
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61489 Closing
+[11970] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61493 Closing
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61491 Closing
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61494 Accepted
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61494 [200]: GET /pwa/icon-192.png
+[11973] [Fri Dec 18 19:29:18 2026] 127.0.0.1:61494 Closing
+[11968] [Fri Dec 18 19:29:20 2026] Failed to poll event
+[11972] [Fri Dec 18 19:29:20 2026] Failed to poll event
+[11970] [Fri Dec 18 19:29:20 2026] 127.0.0.1:61495 Accepted
+[11973] [Fri Dec 18 19:29:20 2026] Failed to poll event
+[11970] [Fri Dec 18 19:29:20 2026] 127.0.0.1:61495 [200]: GET /sw.js
+[11970] [Fri Dec 18 19:29:20 2026] 127.0.0.1:61495 Closing
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61496 Accepted
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61497 Accepted
+[11971] [Fri Dec 18 19:29:25 2026] Failed to poll event
+[Fri Dec 18 12:29:25 2026] 127.0.0.1:61496 [GET] URI: /ae
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61496 Closing
+[Fri Dec 18 12:29:25 2026] 127.0.0.1:61497 [GET] URI: /th/ae
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61497 Closing
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61501 Accepted
+[11973] [Fri Dec 18 19:29:25 2026] Failed to poll event
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61500 Accepted
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61502 Accepted
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61501 [200]: GET /themes/martfury/plugins/bootstrap/css/bootstrap.min.css?v=5.3.7
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61500 [200]: GET /themes/martfury/fonts/Linearicons/Linearicons/Font/demo-files/demo.css
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61503 Accepted
+[11970] [Fri Dec 18 19:29:25 2026] Failed to poll event
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61502 [200]: GET /themes/martfury/plugins/owl-carousel/assets/owl.carousel.min.css
+[11968] [Fri Dec 18 19:29:25 2026] Failed to poll event
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61501 Closing
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61504 Accepted
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61503 [200]: GET /themes/martfury/plugins/owl-carousel/assets/owl.theme.default.min.css
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61505 Accepted
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61504 [200]: GET /themes/martfury/plugins/lightGallery/css/lightgallery.min.css
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61502 Closing
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61500 Closing
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61507 Accepted
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61507 [200]: GET /themes/martfury/plugins/jquery-bar-rating/themes/fontawesome-stars.css
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61509 Accepted
+[11972] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61508 Accepted
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61509 [200]: GET /themes/martfury/plugins/font-awesome/css/font-awesome.min.css
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61507 Closing
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61510 Accepted
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61509 Closing
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61504 Closing
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61506 Accepted
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61511 Accepted
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61503 Closing
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61510 [200]: GET /themes/martfury/css/style.css?v=1.41.7
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61512 Accepted
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61510 Closing
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61506 [200]: GET /themes/martfury/plugins/slick/slick.css
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61511 [200]: GET /themes/martfury/css/style.integration.css?v=1797247019
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61513 Accepted
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61505 [200]: GET /themes/martfury/plugins/nouislider/nouislider.min.css
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61505 Closing
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61514 Accepted
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61506 Closing
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61512 [200]: GET /vendor/core/plugins/ecommerce/css/front-ecommerce.css?v=3.11.8
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61514 [200]: GET /storage/fonts/addc6f2ab3/splusjakartasansv12ldioaomqnqcsa88c7o9yz4kmcoog4ko70yygg-vbd-e.woff2
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61515 Accepted
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61515 [200]: GET /storage/general/alphastarecom-logo.png
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61516 Accepted
+[11972] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61508 [200]: GET /themes/martfury/plugins/select2/css/select2.min.css
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61514 Closing
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61513 [200]: GET /themes/martfury/css/alphastar.css?v=1797528400
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61518 Accepted
+[11972] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61508 Closing
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61511 Closing
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61517 Accepted
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61516 [200]: GET /storage/snipaste-2026-05-14-17-40-07-150x150.png
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61516 Closing
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61512 Closing
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61518 [200]: GET /vendor/core/plugins/language/css/language-public.css?v=2.2.0
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61515 Closing
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61513 Closing
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61518 Closing
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61517 [200]: GET /storage/hand-playstation5-150x150.png
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61517 Closing
+[11968] [Fri Dec 18 19:29:25 2026] Failed to poll event
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61519 Accepted
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61523 Accepted
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61524 Accepted
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61522 Accepted
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61520 Accepted
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61521 Accepted
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61523 [200]: GET /themes/martfury/plugins/slick/slick.min.js
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61524 [200]: GET /themes/martfury/plugins/jquery-bar-rating/jquery.barrating.min.js
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61523 Closing
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61522 [200]: GET /themes/martfury/plugins/owl-carousel/owl.carousel.min.js?v=1.41.7
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61519 [200]: GET /themes/martfury/plugins/jquery-3.7.1.min.js
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61524 Closing
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61520 [200]: GET /themes/martfury/plugins/bootstrap/js/bootstrap.bundle.min.js?v=5.3.7
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61522 Closing
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61521 [200]: GET /themes/martfury/plugins/nouislider/nouislider.min.js
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61525 Accepted
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61526 Accepted
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61525 [200]: GET /themes/martfury/plugins/lightGallery/js/lightgallery.min.js
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61525 Closing
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61519 Closing
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61520 Closing
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61521 Closing
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61526 [200]: GET /themes/martfury/plugins/jquery.matchHeight-min.js
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61526 Closing
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61527 Accepted
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61529 Accepted
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61530 Accepted
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61527 [200]: GET /themes/martfury/plugins/slick-animation.min.js
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61531 Accepted
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61529 [200]: GET /themes/martfury/plugins/masonry.pkgd.min.js
+[11972] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61528 Accepted
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61532 Accepted
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61531 [200]: GET /themes/martfury/plugins/select2/js/select2.min.js
+[11972] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61528 [200]: GET /themes/martfury/plugins/sticky-sidebar/sticky-sidebar.min.js
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61533 Accepted
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61530 [200]: GET /themes/martfury/js/backend.js?v=1.41.7
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61535 Accepted
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61534 Accepted
+[11972] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61528 Closing
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61532 [200]: GET /storage/fonts/addc6f2ab3/splusjakartasansv12ldioaomqnqcsa88c7o9yz4kmcoog4ko20yygg-vb.woff2
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61533 [200]: GET /manifest.webmanifest
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61537 Accepted
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61529 Closing
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61531 Closing
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61534 [200]: GET /storage/fonts/67d2526d1d/sebgaramondv33slgumqsnjdsmc35jdf1k5gr1sdk-yapi.woff2
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61536 Accepted
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61527 Closing
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61537 [200]: GET /themes/martfury/js/main.js?v=1.41.7
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61533 Closing
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61534 Closing
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61536 [200]: GET /storage/fonts/addc6f2ab3/splusjakartasansv12ldioaomqnqcsa88c7o9yz4kmcoog4ko50yygg-vbd-e.woff2
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61538 Accepted
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61539 Accepted
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61540 Accepted
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61532 Closing
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61538 [200]: GET /vendor/core/plugins/ecommerce/js/front-ecommerce.js?v=3.11.8
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61539 [200]: GET /vendor/core/packages/theme/js/toast.js?v=1.41.7
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61537 Closing
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61535 [200]: GET /themes/martfury/fonts/Linearicons/Linearicons/Font/Linearicons.ttf
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61530 Closing
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61541 Accepted
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61536 Closing
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61540 [200]: GET /storage/apple-airpods-serial-3-1.png
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61542 Accepted
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61538 Closing
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61543 Accepted
+[11972] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61544 Accepted
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61541 [200]: GET /storage/cloths.png
+[11972] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61544 [200]: GET /storage/snipaste-2026-05-14-16-14-46.png
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61543 [200]: GET /storage/snipaste-2026-05-14-16-08-18.png
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61540 Closing
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61542 [200]: GET /storage/snipaste-2026-05-14-16-18-40.png
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61535 Closing
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61545 Accepted
+[11972] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61546 Accepted
+[11972] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61544 Closing
+[11972] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61546 [200]: GET /storage/snipaste-2026-05-14-16-16-31.png
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61545 [200]: GET /storage/snipaste-2026-05-14-16-10-11.png
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61547 Accepted
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61539 Closing
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61543 Closing
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61548 Accepted
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61549 Accepted
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61547 [200]: GET /vendor/core/packages/theme/plugins/lazyload.min.js?v=1.41.7
+[11972] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61546 Closing
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61548 [200]: GET /storage/snipaste-2026-05-14-16-12-56.png
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61551 Accepted
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61541 Closing
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61552 Accepted
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61542 Closing
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61550 Accepted
+[11972] [Fri Dec 18 19:29:25 2026] Failed to poll event
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61553 Accepted
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61547 Closing
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61551 [200]: GET /vendor/core/core/base/img/flags/my.svg
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61545 Closing
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61552 [200]: GET /vendor/core/core/base/img/flags/cn.svg
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61551 Closing
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61553 [200]: GET /vendor/core/core/base/img/flags/vn.svg
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61549 [200]: GET /pwa/icon-192.png
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61552 Closing
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61555 Accepted
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61556 Accepted
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61554 Accepted
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61553 Closing
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61555 [200]: GET /storage/general/placeholder.png
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61556 [200]: GET /vendor/core/core/base/img/flags/us.svg
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61550 [200]: GET /vendor/core/core/base/img/flags/th.svg
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61554 [200]: GET /vendor/core/core/base/img/flags/id.svg
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61555 Closing
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61549 Closing
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61557 Accepted
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61556 Closing
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61554 Closing
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61558 Accepted
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61562 Accepted
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61560 Accepted
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61560 [200]: GET /vendor/core/core/base/img/flags/pt.svg
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61559 Accepted
+[11972] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61561 Accepted
+[11972] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61561 [200]: GET /pwa/icon-192.png
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61562 [200]: GET /vendor/core/core/base/img/flags/gb.svg
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61548 Closing
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61550 Closing
+[11970] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61560 Closing
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61557 [200]: GET /vendor/core/core/base/img/flags/kh.svg
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61558 [200]: GET /vendor/core/core/base/img/flags/ph.svg
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61563 Accepted
+[11972] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61561 Closing
+[11972] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61564 Accepted
+[11972] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61564 [200]: GET /vendor/core/core/base/img/flags/ae.svg
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61557 Closing
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61562 Closing
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61565 Accepted
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61565 [200]: GET /themes/martfury/img/404.jpg
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61559 [200]: GET /vendor/core/core/base/img/flags/it.svg
+[11972] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61564 Closing
+[11971] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61565 Closing
+[11973] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61559 Closing
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61563 [200]: GET /vendor/core/core/base/img/flags/es.svg
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61558 Closing
+[11968] [Fri Dec 18 19:29:25 2026] 127.0.0.1:61563 Closing
+[11968] [Fri Dec 18 19:29:27 2026] 127.0.0.1:61568 Accepted
+[11968] [Fri Dec 18 19:29:27 2026] 127.0.0.1:61568 [200]: GET /sw.js
+[11968] [Fri Dec 18 19:29:27 2026] 127.0.0.1:61568 Closing
+[11968] [Fri Dec 18 19:29:44 2026] Failed to poll event
+[11971] [Fri Dec 18 19:29:44 2026] Failed to poll event
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61573 Accepted
+[11973] [Fri Dec 18 19:29:44 2026] Failed to poll event
+[11970] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61574 Accepted
+[Fri Dec 18 12:29:44 2026] 127.0.0.1:61573 [GET] URI: /tkh
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61573 Closing
+[Fri Dec 18 12:29:44 2026] 127.0.0.1:61574 [GET] URI: /th/tkh
+[11970] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61574 Closing
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61578 Accepted
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61579 Accepted
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61581 Accepted
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61580 Accepted
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61581 [200]: GET /themes/martfury/plugins/nouislider/nouislider.min.css
+[11970] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61577 Accepted
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61581 Closing
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61582 Accepted
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61579 [200]: GET /themes/martfury/plugins/owl-carousel/assets/owl.theme.default.min.css
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61580 [200]: GET /themes/martfury/plugins/slick/slick.css
+[11970] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61577 [200]: GET /themes/martfury/fonts/Linearicons/Linearicons/Font/demo-files/demo.css
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61580 Closing
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61578 [200]: GET /themes/martfury/plugins/bootstrap/css/bootstrap.min.css?v=5.3.7
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61582 [200]: GET /storage/fonts/addc6f2ab3/splusjakartasansv12ldioaomqnqcsa88c7o9yz4kmcoog4ko70yygg-vbd-e.woff2
+[11970] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61577 Closing
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61584 Accepted
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61585 Accepted
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61584 [200]: GET /themes/martfury/plugins/lightGallery/css/lightgallery.min.css
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61586 Accepted
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61585 [200]: GET /themes/martfury/plugins/jquery-bar-rating/themes/fontawesome-stars.css
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61583 Accepted
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61583 [200]: GET /themes/martfury/plugins/owl-carousel/assets/owl.carousel.min.css
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61579 Closing
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61586 [200]: GET /themes/martfury/css/style.css?v=1.41.7
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61584 Closing
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61583 Closing
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61582 Closing
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61585 Closing
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61578 Closing
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61587 Accepted
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61586 Closing
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61588 Accepted
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61589 Accepted
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61590 Accepted
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61592 Accepted
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61590 [200]: GET /themes/martfury/plugins/font-awesome/css/font-awesome.min.css
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61593 Accepted
+[11970] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61591 Accepted
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61594 Accepted
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61594 [200]: GET /storage/general/alphastarecom-logo.png
+[11970] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61591 [200]: GET /vendor/core/plugins/ecommerce/css/front-ecommerce.css?v=3.11.8
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61587 [200]: GET /themes/martfury/css/style.integration.css?v=1797247019
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61593 [200]: GET /storage/snipaste-2026-05-14-17-40-07-150x150.png
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61590 Closing
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61592 [200]: GET /manifest.webmanifest
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61595 Accepted
+[11970] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61591 Closing
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61588 [200]: GET /themes/martfury/css/alphastar.css?v=1797528400
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61593 Closing
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61597 Accepted
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61594 Closing
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61597 [200]: GET /storage/fonts/67d2526d1d/sebgaramondv33slgumqsnjdsmc35jdf1k5gr1sdk-yapi.woff2
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61596 Accepted
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61595 [200]: GET /storage/fonts/addc6f2ab3/splusjakartasansv12ldioaomqnqcsa88c7o9yz4kmcoog4ko20yygg-vb.woff2
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61597 Closing
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61589 [200]: GET /themes/martfury/plugins/select2/css/select2.min.css
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61592 Closing
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61598 Accepted
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61596 [200]: GET /themes/martfury/fonts/Linearicons/Linearicons/Font/Linearicons.ttf
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61598 [200]: GET /storage/fonts/addc6f2ab3/splusjakartasansv12ldioaomqnqcsa88c7o9yz4kmcoog4ko50yygg-vbd-e.woff2
+[11973] [Fri Dec 18 19:29:44 2026] Failed to poll event
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61595 Closing
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61599 Accepted
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61600 Accepted
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61598 Closing
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61587 Closing
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61601 Accepted
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61599 [200]: GET /vendor/core/plugins/language/css/language-public.css?v=2.2.0
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61600 [200]: GET /storage/hand-playstation5-150x150.png
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61601 [200]: GET /themes/martfury/plugins/jquery-3.7.1.min.js
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61588 Closing
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61589 Closing
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61602 Accepted
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61603 Accepted
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61599 Closing
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61596 Closing
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61605 Accepted
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61604 Accepted
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61605 [200]: GET /themes/martfury/plugins/jquery.matchHeight-min.js
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61603 [200]: GET /themes/martfury/plugins/owl-carousel/owl.carousel.min.js?v=1.41.7
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61606 Accepted
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61607 Accepted
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61605 Closing
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61608 Accepted
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61604 [200]: GET /themes/martfury/plugins/bootstrap/js/bootstrap.bundle.min.js?v=5.3.7
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61608 [200]: GET /themes/martfury/plugins/slick-animation.min.js
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61600 Closing
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61608 Closing
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61604 Closing
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61606 [200]: GET /themes/martfury/plugins/slick/slick.min.js
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61603 Closing
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61602 [200]: GET /themes/martfury/plugins/nouislider/nouislider.min.js
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61601 Closing
+[11970] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61609 Accepted
+[11970] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61610 Accepted
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61607 [200]: GET /themes/martfury/plugins/jquery-bar-rating/jquery.barrating.min.js
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61611 Accepted
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61612 Accepted
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61602 Closing
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61606 Closing
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61613 Accepted
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61611 [200]: GET /vendor/core/packages/theme/js/toast.js?v=1.41.7
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61607 Closing
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61612 [200]: GET /themes/martfury/plugins/sticky-sidebar/sticky-sidebar.min.js
+[11970] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61609 [200]: GET /themes/martfury/plugins/lightGallery/js/lightgallery.min.js
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61614 Accepted
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61613 [200]: GET /themes/martfury/plugins/masonry.pkgd.min.js
+[11970] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61610 [200]: GET /themes/martfury/plugins/select2/js/select2.min.js
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61614 [200]: GET /themes/martfury/js/main.js?v=1.41.7
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61611 Closing
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61612 Closing
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61614 Closing
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61613 Closing
+[11970] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61609 Closing
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61616 Accepted
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61617 Accepted
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61615 Accepted
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61616 [200]: GET /vendor/core/plugins/ecommerce/js/front-ecommerce.js?v=3.11.8
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61618 Accepted
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61620 Accepted
+[11970] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61610 Closing
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61619 Accepted
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61617 [200]: GET /storage/snipaste-2026-05-14-16-18-40.png
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61618 [200]: GET /storage/snipaste-2026-05-14-16-16-31.png
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61615 [200]: GET /themes/martfury/js/backend.js?v=1.41.7
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61620 [200]: GET /storage/cloths.png
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61616 Closing
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61621 Accepted
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61619 [200]: GET /storage/apple-airpods-serial-3-1.png
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61618 Closing
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61615 Closing
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61623 Accepted
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61617 Closing
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61622 Accepted
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61620 Closing
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61624 Accepted
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61625 Accepted
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61621 [200]: GET /pwa/icon-192.png
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61625 [200]: GET /vendor/core/packages/theme/plugins/lazyload.min.js?v=1.41.7
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61622 [200]: GET /storage/snipaste-2026-05-14-16-08-18.png
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61624 [200]: GET /storage/snipaste-2026-05-14-16-10-11.png
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61625 Closing
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61623 [200]: GET /storage/snipaste-2026-05-14-16-14-46.png
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61619 Closing
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61622 Closing
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61628 Accepted
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61629 Accepted
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61626 Accepted
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61627 Accepted
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61621 Closing
+[11970] [Fri Dec 18 19:29:44 2026] Failed to poll event
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61627 [200]: GET /storage/snipaste-2026-05-14-16-12-56.png
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61628 [200]: GET /storage/general/placeholder.png
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61629 [200]: GET /vendor/core/core/base/img/flags/th.svg
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61623 Closing
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61628 Closing
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61627 Closing
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61626 [200]: GET /pwa/icon-192.png
+[11970] [Fri Dec 18 19:29:44 2026] Failed to poll event
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61632 Accepted
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61624 Closing
+[11970] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61633 Accepted
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61634 Accepted
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61630 Accepted
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61631 Accepted
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61629 Closing
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61634 [200]: GET /vendor/core/core/base/img/flags/id.svg
+[11970] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61633 [200]: GET /vendor/core/core/base/img/flags/vn.svg
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61635 Accepted
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61626 Closing
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61630 [200]: GET /vendor/core/core/base/img/flags/us.svg
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61632 [200]: GET /vendor/core/core/base/img/flags/cn.svg
+[11972] [Fri Dec 18 19:29:44 2026] Failed to poll event
+[11970] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61633 Closing
+[11968] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61632 Closing
+[11970] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61636 Accepted
+[11970] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61636 [200]: GET /vendor/core/core/base/img/flags/ph.svg
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61631 [200]: GET /vendor/core/core/base/img/flags/my.svg
+[11970] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61637 Accepted
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61634 Closing
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61630 Closing
+[11970] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61636 Closing
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61639 Accepted
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61638 Accepted
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61640 Accepted
+[11970] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61637 [200]: GET /vendor/core/core/base/img/flags/it.svg
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61638 [200]: GET /vendor/core/core/base/img/flags/pt.svg
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61635 [200]: GET /vendor/core/core/base/img/flags/kh.svg
+[11970] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61637 Closing
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61640 [200]: GET /vendor/core/core/base/img/flags/es.svg
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61638 Closing
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61641 Accepted
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61639 [200]: GET /vendor/core/core/base/img/flags/gb.svg
+[11973] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61640 Closing
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61642 Accepted
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61631 Closing
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61641 [200]: GET /vendor/core/core/base/img/flags/ae.svg
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61642 [200]: GET /themes/martfury/img/404.jpg
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61635 Closing
+[11971] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61639 Closing
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61641 Closing
+[11972] [Fri Dec 18 19:29:44 2026] 127.0.0.1:61642 Closing
+[11973] [Fri Dec 18 19:29:46 2026] Failed to poll event
+[11972] [Fri Dec 18 19:29:46 2026] 127.0.0.1:61643 Accepted
+[11972] [Fri Dec 18 19:29:46 2026] 127.0.0.1:61643 [200]: GET /sw.js
+[11972] [Fri Dec 18 19:29:46 2026] 127.0.0.1:61643 Closing
+[11973] [Fri Dec 18 19:29:50 2026] Failed to poll event
+[11971] [Fri Dec 18 19:29:50 2026] 127.0.0.1:61645 Accepted
+[11968] [Fri Dec 18 19:29:50 2026] Failed to poll event
+[11972] [Fri Dec 18 19:29:50 2026] 127.0.0.1:61644 Accepted
+[Fri Dec 18 12:29:50 2026] 127.0.0.1:61644 [GET] URI: /kh
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61644 Closing
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61647 Accepted
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61648 Accepted
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61645 [200]: GET /storage/fonts/addc6f2ab3/splusjakartasansv12ldioaomqnqcsa88c7o9yz4kmcoog4ko70yygg-vbd-e.woff2
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61647 [200]: GET /themes/martfury/fonts/Linearicons/Linearicons/Font/demo-files/demo.css
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61645 Closing
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61649 Accepted
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61651 Accepted
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61647 Closing
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61649 [200]: GET /themes/martfury/plugins/owl-carousel/assets/owl.carousel.min.css
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61650 Accepted
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61648 [200]: GET /themes/martfury/plugins/bootstrap/css/bootstrap.min.css?v=5.3.7
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61649 Closing
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61650 [200]: GET /themes/martfury/plugins/owl-carousel/assets/owl.theme.default.min.css
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61651 [200]: GET /themes/martfury/plugins/slick/slick.css
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61651 Closing
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61650 Closing
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61648 Closing
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61652 Accepted
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61653 Accepted
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61654 Accepted
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61655 Accepted
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61652 [200]: GET /themes/martfury/plugins/nouislider/nouislider.min.css
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61657 Accepted
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61656 Accepted
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61658 Accepted
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61657 [200]: GET /themes/martfury/css/style.css?v=1.41.7
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61652 Closing
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61653 [200]: GET /themes/martfury/plugins/lightGallery/css/lightgallery.min.css
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61658 [200]: GET /vendor/core/plugins/ecommerce/css/front-ecommerce.css?v=3.11.8
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61655 [200]: GET /themes/martfury/plugins/select2/css/select2.min.css
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61654 [200]: GET /themes/martfury/plugins/jquery-bar-rating/themes/fontawesome-stars.css
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61658 Closing
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61657 Closing
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61653 Closing
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61656 [200]: GET /themes/martfury/plugins/font-awesome/css/font-awesome.min.css
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61659 Accepted
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61661 Accepted
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61659 [200]: GET /themes/martfury/css/style.integration.css?v=1797247019
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61662 Accepted
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61654 Closing
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61660 Accepted
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61661 [200]: GET /storage/sliderasean.png
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61655 Closing
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61663 Accepted
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61662 [200]: GET /storage/snipaste-2026-05-14-17-40-07-150x150.png
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61660 [200]: GET /themes/martfury/css/alphastar.css?v=1797528400
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61659 Closing
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61656 Closing
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61660 Closing
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61662 Closing
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61663 [200]: GET /storage/general/alphastarecom-logo.png
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61663 Closing
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61661 Closing
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61664 Accepted
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61665 Accepted
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61668 Accepted
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61670 Accepted
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61669 Accepted
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61668 [200]: GET /themes/martfury/plugins/jquery-3.7.1.min.js
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61666 Accepted
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61667 Accepted
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61664 [200]: GET /storage/hand-playstation5-150x150.png
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61670 [200]: GET /themes/martfury/plugins/owl-carousel/owl.carousel.min.js?v=1.41.7
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61666 [200]: GET /manifest.webmanifest
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61665 [200]: GET /vendor/core/plugins/language/css/language-public.css?v=2.2.0
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61668 Closing
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61669 [200]: GET /themes/martfury/plugins/nouislider/nouislider.min.js
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61672 Accepted
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61666 Closing
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61671 Accepted
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61670 Closing
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61664 Closing
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61674 Accepted
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61673 Accepted
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61672 [200]: GET /storage/fonts/addc6f2ab3/splusjakartasansv12ldioaomqnqcsa88c7o9yz4kmcoog4ko20yygg-vb.woff2
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61674 [200]: GET /storage/fonts/addc6f2ab3/splusjakartasansv12ldioaomqnqcsa88c7o9yz4kmcoog4ko50yygg-vbd-e.woff2
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61669 Closing
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61667 [200]: GET /vendor/core/core/base/libraries/ckeditor/content-styles.css
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61674 Closing
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61675 Accepted
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61673 [200]: GET /storage/fonts/67d2526d1d/sebgaramondv33slgumqsnjdsmc35jdf1k5gr1sdk-yapi.woff2
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61676 Accepted
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61675 [200]: GET /themes/martfury/plugins/bootstrap/js/bootstrap.bundle.min.js?v=5.3.7
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61678 Accepted
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61671 [200]: GET /themes/martfury/fonts/Linearicons/Linearicons/Font/Linearicons.ttf
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61677 Accepted
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61672 Closing
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61678 [200]: GET /themes/martfury/plugins/jquery-bar-rating/jquery.barrating.min.js
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61675 Closing
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61679 Accepted
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61678 Closing
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61680 Accepted
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61673 Closing
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61680 [200]: GET /themes/martfury/plugins/lightGallery/js/lightgallery.min.js
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61680 Closing
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61676 [200]: GET /themes/martfury/plugins/jquery.matchHeight-min.js
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61665 Closing
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61681 Accepted
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61681 [200]: GET /themes/martfury/plugins/select2/js/select2.min.js
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61682 Accepted
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61667 Closing
+[11972] [Fri Dec 18 19:29:51 2026] Failed to poll event
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61679 [200]: GET /themes/martfury/plugins/slick-animation.min.js
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61681 Closing
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61682 [200]: GET /themes/martfury/plugins/masonry.pkgd.min.js
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61677 [200]: GET /themes/martfury/plugins/slick/slick.min.js
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61684 Accepted
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61679 Closing
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61685 Accepted
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61682 Closing
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61685 [200]: GET /vendor/core/plugins/ecommerce/js/front-ecommerce.js?v=3.11.8
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61683 Accepted
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61685 Closing
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61686 Accepted
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61676 Closing
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61687 Accepted
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61686 [200]: GET /themes/martfury/plugins/sticky-sidebar/sticky-sidebar.min.js
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61687 [200]: GET /vendor/core/packages/theme/js/toast.js?v=1.41.7
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61684 [200]: GET /themes/martfury/js/backend.js?v=1.41.7
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61683 [200]: GET /themes/martfury/js/main.js?v=1.41.7
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61688 Accepted
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61677 Closing
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61690 Accepted
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61689 Accepted
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61686 Closing
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61691 Accepted
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61691 [200]: GET /storage/snipaste-2026-05-14-16-08-18.png
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61687 Closing
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61692 Accepted
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61689 [200]: GET /storage/cloths.png
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61691 Closing
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61689 Closing
+[Fri Dec 18 12:29:51 2026] 127.0.0.1:61692 [POST] URI: /kh/ajax/render-ui-blocks
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61688 [200]: GET /storage/apple-airpods-serial-3-1.png
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61690 [200]: GET /storage/snipaste-2026-05-14-16-18-40.png
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61693 Accepted
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61694 Accepted
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61671 Closing
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61683 Closing
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61695 Accepted
+[Fri Dec 18 12:29:51 2026] 127.0.0.1:61693 [POST] URI: /kh/ajax/render-ui-blocks
+[Fri Dec 18 12:29:51 2026] 127.0.0.1:61694 [POST] URI: /kh/ajax/render-ui-blocks
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61684 Closing
+[Fri Dec 18 12:29:51 2026] 127.0.0.1:61695 [POST] URI: /kh/ajax/render-ui-blocks
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61692 Closing
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61695 Closing
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61700 Accepted
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61701 Accepted
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61688 Closing
+[Fri Dec 18 12:29:51 2026] 127.0.0.1:61700 [POST] URI: /kh/ajax/render-ui-blocks
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61702 Accepted
+[Fri Dec 18 12:29:51 2026] 127.0.0.1:61702 [POST] URI: /kh/ajax/render-ui-blocks
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61694 Closing
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61704 Accepted
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61690 Closing
+[Fri Dec 18 12:29:51 2026] 127.0.0.1:61704 [POST] URI: /kh/ajax/render-ui-blocks
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61703 Accepted
+[Fri Dec 18 12:29:51 2026] 127.0.0.1:61703 [POST] URI: /kh/ajax/render-ui-blocks
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61704 Closing
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61709 Accepted
+[Fri Dec 18 12:29:51 2026] 127.0.0.1:61709 [POST] URI: /kh/ajax/render-ui-blocks
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61693 Closing
+[11972] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61711 Accepted
+[Fri Dec 18 12:29:51 2026] 127.0.0.1:61711 [POST] URI: /kh/ajax/render-ui-blocks
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61709 Closing
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61713 Accepted
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61713 [200]: GET /themes/martfury/plugins/font-awesome/fonts/fontawesome-webfont.woff2?v=4.6.3
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61713 Closing
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61714 Accepted
+[Fri Dec 18 12:29:51 2026] 127.0.0.1:61714 [POST] URI: /kh/ajax/render-ui-blocks
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61702 Closing
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61716 Accepted
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61716 [200]: GET /pwa/icon-192.png
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61716 Closing
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61717 Accepted
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61717 [200]: GET /storage/snipaste-2026-05-14-16-14-46.png
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61717 Closing
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61718 Accepted
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61718 [200]: GET /storage/snipaste-2026-05-14-16-10-11.png
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61718 Closing
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61719 Accepted
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61719 [200]: GET /storage/snipaste-2026-05-14-16-16-31.png
+[11970] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61700 Closing
+[Fri Dec 18 12:29:51 2026] 127.0.0.1:61701 [POST] URI: /kh/ajax/render-ui-blocks
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61719 Closing
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61720 Accepted
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61721 Accepted
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61720 [200]: GET /storage/snipaste-2026-05-14-16-12-56.png
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61721 [200]: GET /storage/slidertrade.png
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61722 Accepted
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61720 Closing
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61714 Closing
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61703 Closing
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61723 Accepted
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61722 [200]: GET /vendor/core/packages/theme/plugins/lazyload.min.js?v=1.41.7
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61724 Accepted
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61725 Accepted
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61723 [200]: GET /pwa/icon-192.png
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61724 [200]: GET /vendor/core/core/base/img/flags/kh.svg
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61722 Closing
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61725 [200]: GET /vendor/core/core/base/img/flags/us.svg
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61728 Accepted
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61727 Accepted
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61723 Closing
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61727 [200]: GET /vendor/core/core/base/img/flags/my.svg
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61724 Closing
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61729 Accepted
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61727 Closing
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61730 Accepted
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61731 Accepted
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61725 Closing
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61730 [200]: GET /vendor/core/core/base/img/flags/ph.svg
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61721 Closing
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61729 [200]: GET /vendor/core/core/base/img/flags/vn.svg
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61728 [200]: GET /vendor/core/core/base/img/flags/cn.svg
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61730 Closing
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61731 [200]: GET /vendor/core/core/base/img/flags/id.svg
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61729 Closing
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61732 Accepted
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61731 Closing
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61728 Closing
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61733 Accepted
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61735 Accepted
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61734 Accepted
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61735 [200]: GET /vendor/core/core/base/img/flags/es.svg
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61732 [200]: GET /vendor/core/core/base/img/flags/th.svg
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61735 Closing
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61736 Accepted
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61734 [200]: GET /vendor/core/core/base/img/flags/pt.svg
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61733 [200]: GET /storage/salead1.png
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61736 [200]: GET /storage/electronic.png
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61737 Accepted
+[11971] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61734 Closing
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61732 Closing
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61738 Accepted
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61738 [200]: GET /vendor/core/core/base/img/flags/gb.svg
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61738 Closing
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61737 [200]: GET /vendor/core/core/base/img/flags/it.svg
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61739 Accepted
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61736 Closing
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61739 [200]: GET /vendor/core/core/base/img/flags/ae.svg
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61740 Accepted
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61737 Closing
+[11971] [Fri Dec 18 19:29:51 2026] Failed to poll event
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61740 [200]: GET /storage/fashion.png
+[11968] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61741 Accepted
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61739 Closing
+[11973] [Fri Dec 18 19:29:51 2026] 127.0.0.1:61742 Accepted
+[11968] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61741 [200]: GET /storage/gadget.png
+[11973] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61742 [200]: GET /storage/beauty.png
+[11968] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61743 Accepted
+[11973] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61733 Closing
+[11968] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61743 [200]: GET /storage/computers-300x300.png
+[11973] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61742 Closing
+[11968] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61743 Closing
+[11968] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61740 Closing
+[11973] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61744 Accepted
+[11968] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61745 Accepted
+[11968] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61746 Accepted
+[11968] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61745 [200]: GET /storage/cloths-300x300.png
+[11973] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61744 [200]: GET /storage/apple-airpods-serial-3-1-300x300.png
+[11971] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61747 Accepted
+[11968] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61746 [200]: GET /storage/snipaste-2026-05-14-16-18-40-300x300.png
+[11968] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61741 Closing
+[11971] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61747 [200]: GET /storage/snipaste-2026-05-14-16-08-18-300x300.png
+[11973] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61744 Closing
+[11973] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61748 Accepted
+[11973] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61748 [200]: GET /storage/snipaste-2026-05-14-16-14-46-300x300.png
+[11971] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61747 Closing
+[11968] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61745 Closing
+[11973] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61750 Accepted
+[11968] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61746 Closing
+[11971] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61749 Accepted
+[11968] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61751 Accepted
+[11973] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61748 Closing
+[11968] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61752 Accepted
+[11971] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61749 [200]: GET /storage/snipaste-2026-05-14-16-10-11-300x300.png
+[11973] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61750 [200]: GET /storage/snipaste-2026-05-14-16-16-31-300x300.png
+[11973] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61750 Closing
+[11968] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61751 [200]: GET /storage/snipaste-2026-05-14-16-12-56-300x300.png
+[11971] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61749 Closing
+[11968] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61752 [200]: GET /storage/smart-home-speaker2026-300x300.png
+[11973] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61753 Accepted
+[11971] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61754 Accepted
+[11968] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61751 Closing
+[11973] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61753 [200]: GET /storage/headphone-ultra-bass3-300x300.png
+[11968] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61752 Closing
+[11968] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61756 Accepted
+[11971] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61754 [200]: GET /storage/boxed-bluetooth-headphone5-300x300.png
+[11973] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61755 Accepted
+[11971] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61757 Accepted
+[11968] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61756 [200]: GET /storage/macbook-pro-20151-300x300.png
+[11968] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61758 Accepted
+[11971] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61754 Closing
+[11973] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61755 [200]: GET /storage/camera-samsung-ss-24-digital-300x300.png
+[11968] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61758 [200]: GET /storage/macbook-pro-13-inch5-300x300.png
+[11971] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61757 [200]: GET /storage/5-1-300x300.png
+[11973] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61753 Closing
+[11968] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61756 Closing
+[11971] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61759 Accepted
+[11971] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61757 Closing
+[11973] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61760 Accepted
+[11968] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61758 Closing
+[11973] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61755 Closing
+[11971] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61759 [200]: GET /storage/apple-keyboard-digital1-300x300.png
+[11971] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61759 Closing
+[11973] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61760 [200]: GET /storage/macsafe-80w1-300x300.png
+[11973] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61760 Closing
+[11972] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61711 Closing
+[11970] [Fri Dec 18 19:29:52 2026] 127.0.0.1:61701 Closing
+[11970] [Fri Dec 18 19:29:53 2026] Failed to poll event
+[11971] [Fri Dec 18 19:29:53 2026] 127.0.0.1:61761 Accepted
+[11972] [Fri Dec 18 19:29:53 2026] Failed to poll event
+[11973] [Fri Dec 18 19:29:53 2026] Failed to poll event
+[11971] [Fri Dec 18 19:29:53 2026] 127.0.0.1:61761 [200]: GET /sw.js
+[11971] [Fri Dec 18 19:29:53 2026] 127.0.0.1:61761 Closing
+[11968] [Fri Dec 18 19:30:37 2026] Failed to poll event
+[11968] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61779 Accepted
+[11968] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61780 Accepted
+[11973] [Fri Dec 18 19:30:37 2026] Failed to poll event
+[11972] [Fri Dec 18 19:30:37 2026] Failed to poll event
+[11970] [Fri Dec 18 19:30:37 2026] Failed to poll event
+[11973] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61781 Accepted
+[11971] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61778 Accepted
+[11972] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61782 Accepted
+[11970] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61783 Accepted
+[11968] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61779 [200]: GET /storage/logitech-mx-master-3-mouse2-300x300.png
+[11970] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61783 [200]: GET /storage/snipaste-2026-05-14-17-07-05-300x300.png
+[11971] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61778 [200]: GET /storage/customers/14/p1-300x300.jpg
+[11973] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61781 [200]: GET /storage/apple-watch-serial-71-300x300.png
+[11972] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61782 [200]: GET /storage/macbook-pro-13-inch-300x300.png
+[11970] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61783 Closing
+[11973] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61781 Closing
+[11968] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61780 [200]: GET /storage/kindle-paperwhite-e-reader1-300x300.png
+[11971] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61778 Closing
+[11972] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61782 Closing
+[11968] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61779 Closing
+[11968] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61780 Closing
+[11968] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61784 Accepted
+[11968] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61785 Accepted
+[11968] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61784 [200]: GET /storage/hand-playstation5-300x300.png
+[11968] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61785 [200]: GET /storage/snipaste-2026-05-14-17-11-01-300x300.png
+[11968] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61784 Closing
+[11968] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61785 Closing
+[11968] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61786 Accepted
+[11971] [Fri Dec 18 19:30:37 2026] Failed to poll event
+[11973] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61787 Accepted
+[11972] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61788 Accepted
+[11970] [Fri Dec 18 19:30:37 2026] Failed to poll event
+[11972] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61789 Accepted
+[11968] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61786 [200]: GET /storage/sony-wh-1000xm4-wireless-headphones2-300x300.png
+[11971] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61790 Accepted
+[11973] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61787 [200]: GET /storage/gopro-hero10-black-digital1-300x300.png
+[11970] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61791 Accepted
+[11968] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61786 Closing
+[11972] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61788 [200]: GET /storage/apple-keyboard3-300x300.png
+[11973] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61787 Closing
+[11971] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61790 [200]: GET /storage/dell-xps-15-laptop4-300x300.png
+[11970] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61791 [200]: GET /storage/dyson-v11-vacuum-cleaner1-300x300.png
+[11972] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61789 [200]: GET /storage/samsung-galaxy-s22-ultra-digital4-300x300.png
+[11971] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61790 Closing
+[11970] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61791 Closing
+[11972] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61789 Closing
+[11972] [Fri Dec 18 19:30:37 2026] 127.0.0.1:61788 Closing
+[11968] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61793 Accepted
+[11972] [Fri Dec 18 19:30:38 2026] Failed to poll event
+[11970] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61792 Accepted
+[11971] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61794 Accepted
+[11968] [Fri Dec 18 19:30:38 2026] Failed to poll event
+[11971] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61795 Accepted
+[11968] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61793 [200]: GET /storage/sonos-beam-soundbar1-300x300.png
+[11972] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61796 Accepted
+[11970] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61792 [200]: GET /storage/anker-powercore-power-bank5-300x300.png
+[11971] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61794 [200]: GET /storage/black-smart-watches-digital3-300x300.png
+[11968] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61793 Closing
+[11970] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61792 Closing
+[11972] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61796 [200]: GET /storage/canon-eos-r5-camera1-300x300.png
+[11971] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61795 [200]: GET /storage/ipad-pro-129-inch2-300x300.png
+[11972] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61796 Closing
+[11971] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61794 Closing
+[11971] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61795 Closing
+[11971] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61797 Accepted
+[11972] [Fri Dec 18 19:30:38 2026] Failed to poll event
+[11970] [Fri Dec 18 19:30:38 2026] Failed to poll event
+[11971] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61797 [200]: GET /storage/appq.png
+[11971] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61797 Closing
+[11968] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61799 Accepted
+[11973] [Fri Dec 18 19:30:38 2026] Failed to poll event
+[11971] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61798 Accepted
+[11972] [Fri Dec 18 19:30:38 2026] Failed to poll event
+[11970] [Fri Dec 18 19:30:38 2026] Failed to poll event
+[11968] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61799 [200]: GET /themes/martfury/img/app-store.png
+[11971] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61798 [200]: GET /themes/martfury/img/google-play.png
+[11968] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61799 Closing
+[11971] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61798 Closing
+[11968] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61801 Accepted
+[11972] [Fri Dec 18 19:30:38 2026] Failed to poll event
+[11970] [Fri Dec 18 19:30:38 2026] Failed to poll event
+[11971] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61800 Accepted
+[11968] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61801 [200]: GET /storage/samsung-galaxy-buds-pro-300x300.png
+[11971] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61800 [200]: GET /storage/fitbit-sense-smartwatch-digital5-300x300.png
+[11968] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61801 Closing
+[11971] [Fri Dec 18 19:30:38 2026] 127.0.0.1:61800 Closing
+[11970] [Fri Dec 18 19:30:39 2026] Failed to poll event
+[11971] [Fri Dec 18 19:30:39 2026] Failed to poll event
+[11972] [Fri Dec 18 19:30:39 2026] 127.0.0.1:61802 Accepted
+[11972] [Fri Dec 18 19:30:39 2026] 127.0.0.1:61802 [200]: GET /storage/general/placeholder.png
+[11972] [Fri Dec 18 19:30:39 2026] 127.0.0.1:61802 Closing
+[11968] [Fri Dec 18 19:31:56 2026] Failed to poll event
+[11972] [Fri Dec 18 19:31:56 2026] 127.0.0.1:61813 Accepted
+[11971] [Fri Dec 18 19:31:56 2026] Failed to poll event
+[11970] [Fri Dec 18 19:31:56 2026] Failed to poll event
+[11973] [Fri Dec 18 19:31:56 2026] Failed to poll event
+[Fri Dec 18 12:31:56 2026] 127.0.0.1:61813 [GET] URI: /kh
+[11972] [Fri Dec 18 19:31:56 2026] 127.0.0.1:61813 Closing
+[11971] [Fri Dec 18 19:31:56 2026] Failed to poll event
+[11973] [Fri Dec 18 19:31:56 2026] 127.0.0.1:61815 Accepted
+[11973] [Fri Dec 18 19:31:56 2026] 127.0.0.1:61815 [200]: HEAD /storage/appq.png
+[11973] [Fri Dec 18 19:31:56 2026] 127.0.0.1:61815 Closing
+[11968] [Fri Dec 18 19:31:58 2026] Failed to poll event
+[11971] [Fri Dec 18 19:31:58 2026] Failed to poll event
+[11972] [Fri Dec 18 19:31:58 2026] Failed to poll event
+[11973] [Fri Dec 18 19:31:58 2026] 127.0.0.1:61816 Accepted
+[Fri Dec 18 12:31:58 2026] 127.0.0.1:61816 [GET] URI: /kh
+[11973] [Fri Dec 18 19:31:59 2026] 127.0.0.1:61816 Closing
