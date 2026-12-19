@@ -77,9 +77,6 @@
 .ps-cart__footer figure .ps-btn:last-child{background:var(--kbz-red)!important;color:#fff!important;border:1.5px solid var(--kbz-red)!important;box-shadow:0 4px 12px rgba(14, 14, 14, 0.3)}
 .ps-cart__footer figure .ps-btn:last-child:hover{background:var(--kbz-red-2)!important;border-color:var(--kbz-red-2)!important}
 
-/* Khmer script needs a little more line height so text is never clipped */
-html[lang="kh"] .ps-btn,html[lang="km"] .ps-btn,html[lang="kh"] .btn,html[lang="km"] .btn{line-height:1.6!important}
-
 @media (max-width:767.98px){
     .ps-product__shopping .ps-btn{max-width:none;flex:1 1 calc(50% - 5px);padding:0 12px!important;font-size:14.5px!important}
     .ps-product__shopping .ps-product__actions{flex:1 1 100%;justify-content:center}

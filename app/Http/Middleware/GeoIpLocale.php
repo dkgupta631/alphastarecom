@@ -21,7 +21,6 @@ class GeoIpLocale
 
     /** Country code => language codes to try (matched against lang_code / lang_locale). */
     protected const COUNTRY_LANGUAGES = [
-        'KH' => ['kh', 'km'],
         'VN' => ['vi'],
         'ID' => ['id'],
         'MY' => ['ms_MY', 'ms'], 'BN' => ['ms_MY', 'ms'],

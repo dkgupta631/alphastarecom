@@ -45,7 +45,8 @@ class CheckoutLocale
             if ($isCheckout) {
                 $this->apply($request); // in case something reset it during the request
             } elseif ($this->shouldRemember($request, $response)) {
-                $locale = App::getLocale();
+                // The app language can differ from the URL key (Arabic: "ar" is served at /ae).
+                $locale = $this->normalizeLocale(App::getLocale());
                 if ($this->isSupported($locale) && $request->cookie(self::COOKIE) !== $locale) {
                     $response->headers->setCookie(cookie(self::COOKIE, $locale, 60 * 24 * 365));
                 }

@@ -8,6 +8,7 @@ use Botble\Theme\Facades\Theme;
  *  [alphastar-contact][/alphastar-contact]  Contact page: details cards, message form and map.
  *      Optional attribute map_url="https://www.google.com/maps/embed?pb=..." (Google Maps "Embed a map" link).
  *  [alphastar-about][/alphastar-about]      About page: who we are, services, how it works.
+ *  [alphastar-career][/alphastar-career]    Career page: why join, benefits, teams, hiring process.
  *
  * Phone, email and address come from Theme Options (the same values the footer shows).
  */
@@ -25,6 +26,10 @@ app()->booted(function (): void {
 
     add_shortcode('alphastar-about', __('AlphaStar about page'), __('About the marketplace and its services'), function () {
         return Theme::partial('short-codes.alphastar-about');
+    });
+
+    add_shortcode('alphastar-career', __('AlphaStar career page'), __('Why join, benefits, teams and hiring process'), function () {
+        return Theme::partial('short-codes.alphastar-career');
     });
 });
 

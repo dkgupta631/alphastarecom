@@ -22,7 +22,7 @@ if (! function_exists('theme_get_autoplay_speed_options')) {
 if (! function_exists('theme_language_flag')) {
     /**
      * A language flag as a cached <img>. language_flag() inlines the SVG, and some flags
-     * (Cambodia's is 45KB) made every page ~150KB heavier.
+     * (some are over 40KB) made every page ~150KB heavier.
      */
     function theme_language_flag(?string $flag, ?string $name = null, int $height = 16): string
     {

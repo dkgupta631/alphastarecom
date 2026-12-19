@@ -246,6 +246,58 @@ input:focus, textarea:focus, select:focus {
     font-style: normal;
 }
 
+/* main-menu dropdown: a white card with dark, readable items (the bar's light link colour
+   above must not leak into it) */
+.header .navigation .menu > li > .sub-menu {
+    min-width: 240px;
+    padding: 8px;
+    background: var(--as-surface);
+    border: 1px solid var(--as-line-soft);
+    border-top: 3px solid var(--as-gold);
+    border-radius: 0 0 12px 12px;
+    box-shadow: 0 18px 40px -12px rgba(7, 7, 7, .28), 0 4px 12px rgba(7, 7, 7, .06);
+    transform: translateY(10px);
+    transition: opacity .18s ease, transform .18s ease, visibility .18s;
+}
+.header .navigation .menu > li:hover > .sub-menu { transform: translateY(0); }
+.header .navigation .menu > li.menu-item-has-children > a { padding-right: 18px; margin-right: 6px; } /* room for the arrow */
+.header .navigation .menu > li.menu-item-has-children > a:before { display: none; } /* old grey pointer */
+.header .navigation .menu .sub-menu > li + li { margin-top: 2px; }
+.header .navigation .menu .sub-menu > li > a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 14px;
+    border: 0 !important;
+    border-radius: 8px;
+    color: var(--as-text) !important;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0;
+    line-height: 1.45;
+    text-transform: none;
+    white-space: nowrap;
+    transition: background-color .15s ease, color .15s ease;
+}
+.header .navigation .menu .sub-menu > li > a:after {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-top: 1.5px solid currentColor;
+    border-right: 1.5px solid currentColor;
+    transform: rotate(45deg);
+    opacity: 0;
+    transition: opacity .15s ease, transform .15s ease;
+}
+.header .navigation .menu .sub-menu > li > a:hover,
+.header .navigation .menu .sub-menu > li.current-menu-item > a {
+    background: var(--as-gold-tint);
+    color: var(--as-gold-text) !important;
+}
+.header .navigation .menu .sub-menu > li > a:hover:after { opacity: 1; transform: translateX(2px) rotate(45deg); }
+.header .navigation .menu .sub-menu .sub-menu { top: -8px; border-top-width: 1px; border-radius: 12px; }
+
 /* dropdowns and mega menus stay light */
 .menu--dropdown > li:hover { background: var(--as-bg) !important; }
 .menu--dropdown > li:hover > a,
@@ -530,7 +582,14 @@ html:root .ps-layout--shop .ps-layout__right { margin-bottom: 0; }
 .as-cta__lead { margin: 8px 0 0; color: var(--as-chrome-muted); }
 /* the footer's own top margin is not needed after a black band */
 body:has(.as-about) .kbz-footer { margin-top: 0; }
-.as-page.as-about { padding-bottom: 0; }
+body:has(.as-career) .kbz-footer { margin-top: 0; }
+.as-page.as-about, .as-page.as-career { padding-bottom: 0; }
+/* careers: team cards keep their Apply link at the bottom; the list inside a panel is unboxed */
+.as-service--team { display: flex; flex-direction: column; }
+.as-service--team .as-link { margin-top: auto; padding-top: 18px; font-size: 14px; }
+.as-career .as-section__head .as-section__lead { max-width: 620px; margin-left: auto; margin-right: auto; }
+.as-career .as-career__list { margin-top: 22px; padding: 0; background: none; border: 0; border-radius: 0; }
+.as-career .as-career__list li { font-weight: 500; color: var(--as-text); }
 
 /* tablet */
 @media (max-width: 991px) {
