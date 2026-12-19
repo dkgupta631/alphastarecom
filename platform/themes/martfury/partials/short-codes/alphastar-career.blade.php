@@ -57,7 +57,7 @@
     <div class="ps-container">
         <div class="as-intro">
             <div class="as-intro__text">
-                <span class="as-eyebrow as-eyebrow--dark">{{ __('Why join us') }}</span>
+                <span class="as-eyebrow as-eyebrow--dark">dd{{ __('Why join us') }}</span>
                 <h2 class="as-section__title">{{ __('Do the best work of your career') }}</h2>
                 <p>{{ __('AlphaStarEcom is a multi-vendor marketplace that gives independent stores, brands and cooperatives a professional place to sell online. Behind it is a team that cares about trust, quality and the people we serve.') }}</p>
                 <p>{{ __('We value curiosity, clear communication and taking responsibility. Whatever your role, you will work closely with others and help shape how the platform grows.') }}</p>
