@@ -69,3 +69,4 @@ release-manifest.json
 !.env.example
 *.sql
 *.sql.gz
+public/storage.zip
