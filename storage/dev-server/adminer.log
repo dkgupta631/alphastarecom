@@ -21,3 +21,22 @@
 [4704] [Sat Dec 19 14:24:44 2026] Failed to poll event
 [4706] [Sat Dec 19 14:27:44 2026] 127.0.0.1:57606 Closed without sending a request; it was probably just an unused speculative preconnection
 [4706] [Sat Dec 19 14:27:44 2026] 127.0.0.1:57606 Closing
+[4635] [Sat Dec 19 15:58:06 2026] Failed to poll event
+[4705] [Sat Dec 19 15:58:06 2026] Failed to poll event
+[4706] [Sat Dec 19 15:58:06 2026] Failed to poll event
+[4704] [Sat Dec 19 15:58:06 2026] Failed to poll event
+[4707] [Sat Dec 19 15:58:06 2026] 127.0.0.1:65426 Accepted
+[4706] [Sat Dec 19 15:58:06 2026] Failed to poll event
+[4707] [Sat Dec 19 15:58:06 2026] Failed to poll event
+[4704] [Sat Dec 19 15:58:06 2026] 127.0.0.1:65427 Accepted
+[4707] [Sat Dec 19 15:58:06 2026] 127.0.0.1:65426 [200]: GET /?server=127.0.0.1%3A3307&username=alphastar&db=alphastarecom_db&sql=
+[4707] [Sat Dec 19 15:58:06 2026] 127.0.0.1:65426 Closing
+[4706] [Sat Dec 19 15:58:16 2026] Failed to poll event
+[4707] [Sat Dec 19 15:58:16 2026] Failed to poll event
+[4635] [Sat Dec 19 15:58:16 2026] 127.0.0.1:65430 Accepted
+[4705] [Sat Dec 19 15:58:16 2026] Failed to poll event
+[4704] [Sat Dec 19 15:58:16 2026] 127.0.0.1:65427 [200]: POST /?server=127.0.0.1%3A3307&username=alphastar&db=alphastarecom_db&sql=SELECT%20id%2C%20name%2C%20slug%2C%20content%2C%20template%20FROM%20pages%20WHERE%20name%20LIKE%20%27%25career%25%27%3B
+[4704] [Sat Dec 19 15:58:16 2026] 127.0.0.1:65427 Closing
+[4704] [Sat Dec 19 15:58:16 2026] Failed to poll event
+[4635] [Sat Dec 19 16:01:11 2026] 127.0.0.1:65430 Closed without sending a request; it was probably just an unused speculative preconnection
+[4635] [Sat Dec 19 16:01:11 2026] 127.0.0.1:65430 Closing

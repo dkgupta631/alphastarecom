@@ -61,7 +61,7 @@
                 <h2 class="as-section__title">{{ __('Do the best work of your career') }}</h2>
                 <p>{{ __('AlphaStarEcom is a multi-vendor marketplace that gives independent stores, brands and cooperatives a professional place to sell online. Behind it is a team that cares about trust, quality and the people we serve.') }}</p>
                 <p>{{ __('We value curiosity, clear communication and taking responsibility. Whatever your role, you will work closely with others and help shape how the platform grows.') }}</p>
-            </div>
+            </div> 
             <ul class="as-intro__list">
                 @foreach ([__('Work that directly helps shoppers and sellers'), __('A team that values ideas from everyone'), __('Clear goals and honest feedback'), __('Opportunities to learn and take on more')] as $point)
                     <li><span class="as-tick" aria-hidden="true">{!! $svg('check') !!}</span>{{ $point }}</li>
