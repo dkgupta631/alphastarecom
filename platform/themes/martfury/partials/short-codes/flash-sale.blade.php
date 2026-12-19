@@ -46,4 +46,15 @@
             </div>
         </div>
     </div>
+    <style>
+    /* Deal cards: equal-height titles that never clip, a tidy rating row and a rounded sold bar. */
+    .ps-deal-of-day .ps-product--inner .ps-product__vendor{margin:0 0 8px;padding-bottom:8px;font-size:13px;line-height:1.4}
+    .ps-deal-of-day .ps-product--inner .ps-product__title{display:-webkit-box!important;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;line-height:1.4!important;height:2.8em;max-height:none!important;padding:0!important;margin:0 0 6px!important}
+    .ps-deal-of-day .ps-product--inner .rating_wrap{display:flex;align-items:center;gap:6px;height:20px;margin:0 0 12px}
+    .ps-deal-of-day .ps-product--inner .rating_wrap .rating{flex:0 0 auto}
+    .ps-deal-of-day .ps-product__progress-bar .ps-progress__value{height:8px!important;border-radius:999px;overflow:hidden;margin-bottom:8px!important}
+    .ps-deal-of-day .ps-product__progress-bar .ps-progress__value>span{border-radius:999px;max-width:100%}
+    .ps-deal-of-day .ps-product__progress-bar p{margin:0!important;font-size:13px;line-height:1.4;color:var(--as-muted,#6b7280)}
+    .ps-deal-of-day .ps-product__progress-bar p.text-danger{color:#dc3545!important;font-weight:600}
+    </style>
 @endif

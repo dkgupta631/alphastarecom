@@ -47,3 +47,19 @@
         </div>
     </div>
 </div>
+<style>
+/* The screenshot fills the left half edge to edge; the text is centred in the right half. */
+.ps-download-app .ps-block--download-app{padding:0!important;overflow:hidden}
+.ps-download-app .ps-block--download-app>.container{max-width:none;padding:0}
+.ps-download-app .ps-block--download-app .row{margin:0;align-items:stretch}
+.ps-download-app .ps-block--download-app .row>[class*=col-]{padding:0}
+.ps-download-app .ps-block--download-app .ps-block__thumbnail{height:100%;margin:0}
+.ps-download-app .ps-block--download-app .ps-block__thumbnail img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.ps-download-app .ps-block--download-app .ps-block__content{height:100%;display:flex;flex-direction:column;justify-content:center;padding:40px 56px}
+.ps-download-app .ps-block--download-app .download-link{margin-bottom:0}
+@media (max-width:991px){
+    .ps-download-app .ps-block--download-app .ps-block__thumbnail,
+    .ps-download-app .ps-block--download-app .ps-block__thumbnail img{height:auto}
+    .ps-download-app .ps-block--download-app .ps-block__content{padding:28px 20px 32px}
+}
+</style>
