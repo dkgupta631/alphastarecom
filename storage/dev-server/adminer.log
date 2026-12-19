@@ -14,3 +14,10 @@
 [4707] [Sat Dec 19 13:39:59 2026] 127.0.0.1:56644 Accepted
 [4707] [Sat Dec 19 13:39:59 2026] 127.0.0.1:56644 [200]: GET /?server=127.0.0.1%3A3307&username=alphastar&db=alphastarecom_db&script=db
 [4707] [Sat Dec 19 13:39:59 2026] 127.0.0.1:56644 Closing
+[4635] [Sat Dec 19 14:24:44 2026] Failed to poll event
+[4707] [Sat Dec 19 14:24:44 2026] Failed to poll event
+[4706] [Sat Dec 19 14:24:44 2026] 127.0.0.1:57606 Accepted
+[4705] [Sat Dec 19 14:24:44 2026] Failed to poll event
+[4704] [Sat Dec 19 14:24:44 2026] Failed to poll event
+[4706] [Sat Dec 19 14:27:44 2026] 127.0.0.1:57606 Closed without sending a request; it was probably just an unused speculative preconnection
+[4706] [Sat Dec 19 14:27:44 2026] 127.0.0.1:57606 Closing

@@ -60,7 +60,7 @@
             </span>
             <span class="kbz-acct__txt">
                 <small>{{ __('Welcome') }}</small>
-                <strong>sss{{ __('Login') }} / {{ __('Register') }}</strong>
+                <strong>k{{ __('Login') }} / {{ __('Register') }}</strong>
             </span>
         </a>
     @endif
