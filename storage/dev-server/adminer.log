@@ -1,13 +1,16 @@
-[11987] [Fri Dec 18 16:52:29 2026] PHP 8.4.1 Development Server (http://127.0.0.1:8080) started
-[11986] [Fri Dec 18 16:52:29 2026] PHP 8.4.1 Development Server (http://127.0.0.1:8080) started
-[11988] [Fri Dec 18 16:52:29 2026] PHP 8.4.1 Development Server (http://127.0.0.1:8080) started
-[11989] [Fri Dec 18 16:52:29 2026] PHP 8.4.1 Development Server (http://127.0.0.1:8080) started
-[11984] [Fri Dec 18 16:52:29 2026] PHP 8.4.1 Development Server (http://127.0.0.1:8080) started
-[11984] [Fri Dec 18 16:52:36 2026] 127.0.0.1:57739 Accepted
-[11989] [Fri Dec 18 16:52:36 2026] Failed to poll event
-[11988] [Fri Dec 18 16:52:36 2026] Failed to poll event
-[11988] [Fri Dec 18 16:52:36 2026] 127.0.0.1:57740 Accepted
-[11984] [Fri Dec 18 16:52:36 2026] 127.0.0.1:57739 [403]: GET /?server=127.0.0.1%3A3307&username=alphastar&db=alphastarecom_db
-[11984] [Fri Dec 18 16:52:36 2026] 127.0.0.1:57739 Closing
-[11988] [Fri Dec 18 16:52:39 2026] 127.0.0.1:57740 [200]: POST /?server=127.0.0.1%3A3307&username=alphastar&db=alphastarecom_db&script=version
-[11988] [Fri Dec 18 16:52:39 2026] 127.0.0.1:57740 Closing
+[4704] [Sat Dec 19 13:38:37 2026] PHP 8.4.1 Development Server (http://127.0.0.1:8080) started
+[4705] [Sat Dec 19 13:38:37 2026] PHP 8.4.1 Development Server (http://127.0.0.1:8080) started
+[4635] [Sat Dec 19 13:38:37 2026] PHP 8.4.1 Development Server (http://127.0.0.1:8080) started
+[4706] [Sat Dec 19 13:38:37 2026] PHP 8.4.1 Development Server (http://127.0.0.1:8080) started
+[4707] [Sat Dec 19 13:38:37 2026] PHP 8.4.1 Development Server (http://127.0.0.1:8080) started
+[4635] [Sat Dec 19 13:39:57 2026] Failed to poll event
+[4706] [Sat Dec 19 13:39:57 2026] 127.0.0.1:56640 Accepted
+[4705] [Sat Dec 19 13:39:57 2026] 127.0.0.1:56641 Accepted
+[4707] [Sat Dec 19 13:39:57 2026] Failed to poll event
+[4706] [Sat Dec 19 13:39:59 2026] 127.0.0.1:56640 [302]: POST /?server=127.0.0.1%3A3307&username=alphastar&db=alphastarecom_db
+[4706] [Sat Dec 19 13:39:59 2026] 127.0.0.1:56640 Closing
+[4705] [Sat Dec 19 13:39:59 2026] 127.0.0.1:56641 [200]: GET /?server=127.0.0.1%3A3307&username=alphastar&db=alphastarecom_db
+[4705] [Sat Dec 19 13:39:59 2026] 127.0.0.1:56641 Closing
+[4707] [Sat Dec 19 13:39:59 2026] 127.0.0.1:56644 Accepted
+[4707] [Sat Dec 19 13:39:59 2026] 127.0.0.1:56644 [200]: GET /?server=127.0.0.1%3A3307&username=alphastar&db=alphastarecom_db&script=db
+[4707] [Sat Dec 19 13:39:59 2026] 127.0.0.1:56644 Closing
